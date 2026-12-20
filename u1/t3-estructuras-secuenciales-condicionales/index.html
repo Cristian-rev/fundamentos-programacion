@@ -162,6 +162,29 @@
            Agrega aquí los estilos propios de este OVA
            ============================================= */
     </style>
+    <!-- Estilos del puente PSeInt → Python y de la retroalimentación (añadidos; no alteran la plantilla) -->
+    <style>
+        .py-puente { margin-top: 1.5rem; padding: 1rem 1.25rem; border: 1px solid #bbf7d0; border-left: 4px solid #3776ab; border-radius: .5rem; background: #f8fafc; }
+        .py-puente h3 { font-weight: 700; color: #1e3a5f; margin-bottom: .5rem; }
+        .py-puente p { margin: .5rem 0; font-size: .95rem; }
+        .py-puente pre { background: #0f172a; color: #e2e8f0; padding: .9rem 1rem; border-radius: .4rem; overflow-x: auto; font-size: .9rem; line-height: 1.5; }
+        .py-puente code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+        .py-puente p code, .py-puente td code { background: #e2e8f0; padding: 0 .25rem; border-radius: .2rem; font-size: .88em; }
+        .py-predice { background: #fffbeb; border: 1px solid #fde68a; padding: .5rem .75rem; border-radius: .4rem; }
+        .py-boton { display: inline-block; background: #3776ab; color: #fff !important; font-weight: 600; padding: .45rem .9rem; border-radius: .4rem; text-decoration: none; }
+        .py-boton:hover { background: #2b5b84; }
+        .py-boton:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+        .py-nota { font-size: .9rem; color: #334155; }
+        .py-tabla-wrap { overflow-x: auto; }
+        .py-tabla { width: 100%; border-collapse: collapse; font-size: .9rem; }
+        .py-tabla th, .py-tabla td { border: 1px solid #cbd5e1; padding: .45rem .6rem; text-align: left; vertical-align: top; }
+        .py-tabla th { background: #e0f2fe; }
+        .quiz-option.fb-correcta { border-color: #16a34a !important; background: #f0fdf4; }
+        .quiz-option.fb-incorrecta { border-color: #dc2626 !important; background: #fef2f2; }
+        .fb-explicacion { margin-top: .6rem; padding: .6rem .8rem; border-radius: .4rem; font-size: .92rem; }
+        .fb-explicacion.ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
+        .fb-explicacion.mal { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+    </style>
 </head>
 <body class="bg-slate-50">
 
@@ -298,6 +321,18 @@
                                     <p class="text-green-800"><span class="text-xl">➡️</span> Si se cambia el orden de las instrucciones de una estructura secuencial, el resultado del algoritmo puede ser incorrecto o no tener sentido.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: estructura secuencial">
+                                    <h3>🐍 En Python: estructura secuencial</h3>
+                                    <p>El área de un rectángulo, paso por paso.</p>
+                                    <pre><code>base = float(input("Base: "))
+altura = float(input("Altura: "))
+area = base * altura
+print("Área:", area)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> con base 4 y altura 2.5 (ya cargadas en Python Tutor), ¿qué área se mostrará?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=base%20%3D%20float%28input%28%22Base%3A%20%22%29%29%0Aaltura%20%3D%20float%28input%28%22Altura%3A%20%22%29%29%0Aarea%20%3D%20base%20%2A%20altura%0Aprint%28%22%C3%81rea%3A%22%2C%20area%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%224%22%2C%20%222.5%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">La asignación <em>area &lt;- base * altura</em> de PSeInt se escribe <code>area = base * altura</code>. Cada línea se ejecuta una sola vez, en orden.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -330,6 +365,18 @@
                                     </div>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: condicional simple (&lt;code&gt;if&lt;/code&gt;)">
+                                    <h3>🐍 En Python: condicional simple (<code>if</code>)</h3>
+                                    <p>Muestra un mensaje solo si el número es positivo.</p>
+                                    <pre><code>n = int(input("Ingrese un número: "))
+if n &gt; 0:
+    print("Es positivo")
+print("Fin del programa")</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> si el usuario escribe -3 (ya cargado en Python Tutor), ¿qué líneas se mostrarán?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=n%20%3D%20int%28input%28%22Ingrese%20un%20n%C3%BAmero%3A%20%22%29%29%0Aif%20n%20%3E%200%3A%0A%20%20%20%20print%28%22Es%20positivo%22%29%0Aprint%28%22Fin%20del%20programa%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%22-3%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota"><em>Si (n &gt; 0) entonces</em> se escribe <code>if n &gt; 0:</code>. Los dos puntos y la sangría marcan el bloque que depende de la condición; no existe <em>FinSi</em>: el bloque termina donde termina la sangría.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -366,6 +413,19 @@
                                     <p class="text-green-800"><span class="text-xl">⚖️</span> En un restaurante que aplica un descuento especial los martes, la condición 'día == martes' decide entre dos caminos: aplicar el descuento o cobrar el valor normal.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: condicional doble (&lt;code&gt;if&lt;/code&gt; … &lt;code&gt;else&lt;/code&gt;)">
+                                    <h3>🐍 En Python: condicional doble (<code>if</code> … <code>else</code>)</h3>
+                                    <p>Aprobación de una nota en la escala de 0 a 5.</p>
+                                    <pre><code>nota = float(input("Nota: "))
+if nota &gt;= 3.0:
+    print("Aprobado")
+else:
+    print("Reprobado")</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿qué se muestra con la nota 2.9 (ya cargada en Python Tutor)? ¿Y con 3.0?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=nota%20%3D%20float%28input%28%22Nota%3A%20%22%29%29%0Aif%20nota%20%3E%3D%203.0%3A%0A%20%20%20%20print%28%22Aprobado%22%29%0Aelse%3A%0A%20%20%20%20print%28%22Reprobado%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%222.9%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota"><em>SiNo</em> se escribe <code>else:</code>. Siempre se ejecuta exactamente uno de los dos bloques, nunca ambos ni ninguno.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -398,6 +458,23 @@
                                     </div>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: condicionales múltiples (&lt;code&gt;elif&lt;/code&gt;)">
+                                    <h3>🐍 En Python: condicionales múltiples (<code>elif</code>)</h3>
+                                    <p>La clasificación de notas de 0 a 100 del ejemplo.</p>
+                                    <pre><code>nota = int(input("Nota (0 a 100): "))
+if nota &gt;= 90:
+    print("Excelente")
+elif nota &gt;= 80:
+    print("Sobresaliente")
+elif nota &gt;= 70:
+    print("Aprobado")
+else:
+    print("Reprobado")</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> con la nota 85 (ya cargada en Python Tutor), ¿cuántas condiciones se evalúan antes de mostrar el resultado?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=nota%20%3D%20int%28input%28%22Nota%20%280%20a%20100%29%3A%20%22%29%29%0Aif%20nota%20%3E%3D%2090%3A%0A%20%20%20%20print%28%22Excelente%22%29%0Aelif%20nota%20%3E%3D%2080%3A%0A%20%20%20%20print%28%22Sobresaliente%22%29%0Aelif%20nota%20%3E%3D%2070%3A%0A%20%20%20%20print%28%22Aprobado%22%29%0Aelse%3A%0A%20%20%20%20print%28%22Reprobado%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%2285%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota"><em>SiNo Si</em> se escribe <code>elif</code>. Las condiciones se revisan en orden y se ejecuta solo el primer bloque cuya condición sea verdadera; por eso el orden de los rangos importa.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -434,6 +511,23 @@
                                     <p class="text-green-800"><span class="text-xl">🔀</span> La estructura SEGÚN es una alternativa más clara que muchos SI anidados cuando todas las condiciones comparan la misma variable contra valores distintos.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: el equivalente de SEGÚN">
+                                    <h3>🐍 En Python: el equivalente de SEGÚN</h3>
+                                    <p>El día de la semana a partir de un número.</p>
+                                    <pre><code>dia = int(input("Número del día: "))
+if dia == 1:
+    print("Lunes")
+elif dia == 2:
+    print("Martes")
+elif dia == 3:
+    print("Miércoles")
+else:
+    print("Día no válido")</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿qué se muestra con el valor 2 (ya cargado en Python Tutor)? ¿Y con 7?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=dia%20%3D%20int%28input%28%22N%C3%BAmero%20del%20d%C3%ADa%3A%20%22%29%29%0Aif%20dia%20%3D%3D%201%3A%0A%20%20%20%20print%28%22Lunes%22%29%0Aelif%20dia%20%3D%3D%202%3A%0A%20%20%20%20print%28%22Martes%22%29%0Aelif%20dia%20%3D%3D%203%3A%0A%20%20%20%20print%28%22Mi%C3%A9rcoles%22%29%0Aelse%3A%0A%20%20%20%20print%28%22D%C3%ADa%20no%20v%C3%A1lido%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%222%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">La forma más común de escribir <em>Según</em> en Python es una cadena de <code>if</code>/<code>elif</code> que compara la misma variable. Desde la versión 3.10, Python también tiene <code>match</code>/<code>case</code>, muy parecido a <em>Según</em>. <em>De Otro Modo</em> corresponde al <code>else</code> final.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -483,6 +577,20 @@
                         </div>
                     </div>
 
+                    <div class="bg-white border-l-4 border-green-500 rounded-lg shadow-sm p-6">
+                        <h3 class="text-xl font-bold text-green-700 mb-3">🐍 Paso siguiente: de PSeInt a Python</h3>
+                        <p class="mb-4 text-slate-700 leading-relaxed">
+                            Cuando tu pseudocódigo funcione, tradúcelo a Python usando los ejemplos en Python de este OVA y ejecútalo paso a paso en <a class="underline text-green-700" href="https://pythontutor.com/visualize.html#mode=edit" target="_blank" rel="noopener">Python Tutor</a>. Anota en tu cuaderno si la salida coincide con la que predijiste.
+                        </p>
+                        <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
+                            <p class="text-sm text-green-800 mb-2">
+                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el tutor enlazado en el aula de Moodle. Te orienta con preguntas y pistas, pero no te entrega el código completo.
+                            </p>
+                            <p class="text-sm text-green-800">
+                                <span class="font-bold">📝 Declaración:</span> al entregar, indica si usaste el tutor de IA y para qué (por ejemplo: «le pedí una pista para la condición del ciclo»).
+                            </p>
+                        </div>
+                    </div>
                     <!-- [FIN CONTENIDO — ACTIVIDADES] -->
 
                 </div>
@@ -680,6 +788,30 @@
             }
         ];
 
+        // Retroalimentación por pregunta: [si acierta, si falla]
+        const quizFeedback = [
+            [
+                        "Correcto: en la estructura secuencial cada instrucción se ejecuta una vez, en el orden en que está escrita.",
+                        "Repetir corresponde a los ciclos (Unidad 2) y ejecutar según una condición corresponde a los condicionales. La secuencial solo sigue el orden escrito."
+            ],
+            [
+                        "Correcto: si la condición es falsa, el bloque se omite y el algoritmo continúa con la instrucción siguiente.",
+                        "En un Si simple no hay rama alternativa: cuando la condición es falsa, el bloque no se ejecuta, pero el algoritmo sigue; no termina ni genera error."
+            ],
+            [
+                        "Correcto: la doble tiene dos ramas (Si y SiNo) y siempre ejecuta una de ellas.",
+                        "Revisa el subtema 3: la diferencia es que la doble ofrece un bloque para cuando la condición es falsa. La simple, en ese caso, no ejecuta nada."
+            ],
+            [
+                        "Correcto: varios rangos excluyentes se resuelven con condicionales anidados (elif en Python).",
+                        "Con un solo Si solo se distinguen dos casos. Para cuatro categorías se necesitan condiciones encadenadas: SI anidados (subtema 4)."
+            ],
+            [
+                        "Correcto: SEGÚN compara una sola variable con una lista de valores posibles.",
+                        "SEGÚN sirve cuando la misma variable se compara con valores concretos (1, 2, 3…). Si las condiciones involucran rangos o variables distintas, se usan SI anidados."
+            ]
+];
+
         // Renderizado del quiz — NO MODIFICAR
         const quizContainer = document.getElementById('quiz-container');
         quizData.forEach((item, index) => {
@@ -756,6 +888,27 @@
         // Agrega aquí el código JavaScript de los elementos interactivos
         // de la sección de Contenido y Actividades.
         // Ejemplos: calculadoras, simuladores, drag & drop, etc.
+
+        // Retroalimentación por pregunta al finalizar la evaluación
+        document.getElementById('submit-quiz-btn').addEventListener('click', () => {
+            quizData.forEach((item, index) => {
+                const opciones = document.querySelectorAll(`.quiz-option[data-question="${index}"]`);
+                const elegida = document.querySelector(`.quiz-option.selected[data-question="${index}"]`);
+                opciones.forEach(o => o.classList.remove('fb-correcta', 'fb-incorrecta'));
+                const bloque = opciones[0].closest('.mb-6');
+                let caja = bloque.querySelector('.fb-explicacion');
+                if (!caja) { caja = document.createElement('div'); caja.setAttribute('role', 'status'); bloque.appendChild(caja); }
+                if (!elegida) {
+                    caja.className = 'fb-explicacion mal';
+                    caja.textContent = 'Sin responder. ' + quizFeedback[index][1];
+                    return;
+                }
+                const acierto = parseInt(elegida.dataset.option) === item.correct;
+                elegida.classList.add(acierto ? 'fb-correcta' : 'fb-incorrecta');
+                caja.className = 'fb-explicacion ' + (acierto ? 'ok' : 'mal');
+                caja.textContent = (acierto ? '✔ ' : '✘ ') + quizFeedback[index][acierto ? 0 : 1];
+            });
+        });
     </script>
 
     <!-- Plugin de accesibilidad — NO MODIFICAR NI MOVER -->

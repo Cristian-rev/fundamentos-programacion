@@ -162,6 +162,29 @@
            Agrega aquí los estilos propios de este OVA
            ============================================= */
     </style>
+    <!-- Estilos del puente PSeInt → Python y de la retroalimentación (añadidos; no alteran la plantilla) -->
+    <style>
+        .py-puente { margin-top: 1.5rem; padding: 1rem 1.25rem; border: 1px solid #bbf7d0; border-left: 4px solid #3776ab; border-radius: .5rem; background: #f8fafc; }
+        .py-puente h3 { font-weight: 700; color: #1e3a5f; margin-bottom: .5rem; }
+        .py-puente p { margin: .5rem 0; font-size: .95rem; }
+        .py-puente pre { background: #0f172a; color: #e2e8f0; padding: .9rem 1rem; border-radius: .4rem; overflow-x: auto; font-size: .9rem; line-height: 1.5; }
+        .py-puente code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+        .py-puente p code, .py-puente td code { background: #e2e8f0; padding: 0 .25rem; border-radius: .2rem; font-size: .88em; }
+        .py-predice { background: #fffbeb; border: 1px solid #fde68a; padding: .5rem .75rem; border-radius: .4rem; }
+        .py-boton { display: inline-block; background: #3776ab; color: #fff !important; font-weight: 600; padding: .45rem .9rem; border-radius: .4rem; text-decoration: none; }
+        .py-boton:hover { background: #2b5b84; }
+        .py-boton:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+        .py-nota { font-size: .9rem; color: #334155; }
+        .py-tabla-wrap { overflow-x: auto; }
+        .py-tabla { width: 100%; border-collapse: collapse; font-size: .9rem; }
+        .py-tabla th, .py-tabla td { border: 1px solid #cbd5e1; padding: .45rem .6rem; text-align: left; vertical-align: top; }
+        .py-tabla th { background: #e0f2fe; }
+        .quiz-option.fb-correcta { border-color: #16a34a !important; background: #f0fdf4; }
+        .quiz-option.fb-incorrecta { border-color: #dc2626 !important; background: #fef2f2; }
+        .fb-explicacion { margin-top: .6rem; padding: .6rem .8rem; border-radius: .4rem; font-size: .92rem; }
+        .fb-explicacion.ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
+        .fb-explicacion.mal { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+    </style>
 </head>
 <body class="bg-slate-50">
 
@@ -292,6 +315,18 @@
                                     <p class="text-green-800"><span class="text-xl">☕</span> El mismo procedimiento —calentar, colocar, verter, servir— siempre produce el mismo resultado si se sigue en el orden correcto: esa es la esencia de un algoritmo.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: un algoritmo secuencial">
+                                    <h3>🐍 En Python: un algoritmo secuencial</h3>
+                                    <p>El algoritmo para preparar café, escrito como un programa que muestra cada paso en orden.</p>
+                                    <pre><code>print("1. Calentar el agua")
+print("2. Colocar café en el filtro")
+print("3. Verter agua caliente")
+print("4. Servir en la taza")</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿en qué orden aparecerán los mensajes? ¿Qué pasaría si intercambias la línea 3 con la línea 4?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=print%28%221.%20Calentar%20el%20agua%22%29%0Aprint%28%222.%20Colocar%20caf%C3%A9%20en%20el%20filtro%22%29%0Aprint%28%223.%20Verter%20agua%20caliente%22%29%0Aprint%28%224.%20Servir%20en%20la%20taza%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">Python ejecuta las instrucciones de arriba hacia abajo, una tras otra, igual que un algoritmo secuencial en PSeInt (<em>Escribir</em> equivale a <code>print</code>). El orden de las líneas es el orden de los pasos.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -357,6 +392,19 @@
                                     </div>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: un algoritmo cuantitativo">
+                                    <h3>🐍 En Python: un algoritmo cuantitativo</h3>
+                                    <p>El promedio de tres notas: leer, sumar, dividir y mostrar.</p>
+                                    <pre><code>nota1 = float(input("Nota 1: "))
+nota2 = float(input("Nota 2: "))
+nota3 = float(input("Nota 3: "))
+promedio = (nota1 + nota2 + nota3) / 3
+print("Promedio:", promedio)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> con las notas 3.5, 4.0 y 2.8 (ya cargadas en Python Tutor), calcula el promedio a mano antes de ejecutar.</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=nota1%20%3D%20float%28input%28%22Nota%201%3A%20%22%29%29%0Anota2%20%3D%20float%28input%28%22Nota%202%3A%20%22%29%29%0Anota3%20%3D%20float%28input%28%22Nota%203%3A%20%22%29%29%0Apromedio%20%3D%20%28nota1%20%2B%20nota2%20%2B%20nota3%29%20%2F%203%0Aprint%28%22Promedio%3A%22%2C%20promedio%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%223.5%22%2C%20%224.0%22%2C%20%222.8%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota"><em>Leer nota1</em> se escribe <code>nota1 = float(input(...))</code>: <code>input</code> lee texto y <code>float</code> lo convierte en número con decimales. Los paréntesis hacen que primero se sume y luego se divida.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -426,6 +474,21 @@
                                     <p class="text-green-800"><span class="text-xl">🔑</span> Sin importar si se trata de actividades cotidianas, operaciones matemáticas o programación web, la lógica detrás es siempre la misma: ordenar los pasos para resolver un problema de manera clara, precisa y eficiente.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: entrada, proceso y salida">
+                                    <h3>🐍 En Python: entrada, proceso y salida</h3>
+                                    <p>El subtotal de una compra, con cada parte del algoritmo marcada en un comentario.</p>
+                                    <pre><code># Entrada
+precio = int(input("Precio del producto: "))
+cantidad = int(input("Cantidad: "))
+# Proceso
+subtotal = precio * cantidad
+# Salida
+print("Subtotal:", subtotal)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> si el precio es 2500 y la cantidad es 4 (ya cargados en Python Tutor), ¿qué subtotal se mostrará?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=%23%20Entrada%0Aprecio%20%3D%20int%28input%28%22Precio%20del%20producto%3A%20%22%29%29%0Acantidad%20%3D%20int%28input%28%22Cantidad%3A%20%22%29%29%0A%23%20Proceso%0Asubtotal%20%3D%20precio%20%2A%20cantidad%0A%23%20Salida%0Aprint%28%22Subtotal%3A%22%2C%20subtotal%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%222500%22%2C%20%224%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">Las líneas que empiezan con <code>#</code> son comentarios: Python no las ejecuta, pero ayudan a leer el algoritmo. Identificar entrada, proceso y salida antes de escribir código es el primer paso de cualquier programa.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -475,6 +538,20 @@
                         </div>
                     </div>
 
+                    <div class="bg-white border-l-4 border-green-500 rounded-lg shadow-sm p-6">
+                        <h3 class="text-xl font-bold text-green-700 mb-3">🐍 Paso siguiente: de PSeInt a Python</h3>
+                        <p class="mb-4 text-slate-700 leading-relaxed">
+                            Cuando tu pseudocódigo funcione, tradúcelo a Python usando los ejemplos en Python de este OVA y ejecútalo paso a paso en <a class="underline text-green-700" href="https://pythontutor.com/visualize.html#mode=edit" target="_blank" rel="noopener">Python Tutor</a>. Anota en tu cuaderno si la salida coincide con la que predijiste.
+                        </p>
+                        <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
+                            <p class="text-sm text-green-800 mb-2">
+                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el tutor enlazado en el aula de Moodle. Te orienta con preguntas y pistas, pero no te entrega el código completo.
+                            </p>
+                            <p class="text-sm text-green-800">
+                                <span class="font-bold">📝 Declaración:</span> al entregar, indica si usaste el tutor de IA y para qué (por ejemplo: «le pedí una pista para la condición del ciclo»).
+                            </p>
+                        </div>
+                    </div>
                     <!-- [FIN CONTENIDO — ACTIVIDADES] -->
 
                 </div>
@@ -667,6 +744,26 @@
             }
         ];
 
+        // Retroalimentación por pregunta: [si acierta, si falla]
+        const quizFeedback = [
+            [
+                        "Correcto: un algoritmo es una secuencia ordenada y finita de pasos para resolver un problema o lograr un objetivo.",
+                        "Revisa el subtema 1: un algoritmo es la secuencia de pasos, no el lenguaje en que se escribe ni el programa ya compilado. Un mismo algoritmo puede escribirse en PSeInt o en Python."
+            ],
+            [
+                        "Correcto: la ambigüedad es lo contrario de la claridad y la precisión; un buen algoritmo no admite interpretaciones distintas.",
+                        "Claridad, finitud y precisión sí son características de un buen algoritmo (subtema 2). La pregunta pide la que NO lo es."
+            ],
+            [
+                        "Correcto: incluye operaciones matemáticas (sumar y dividir), por eso es cuantitativo.",
+                        "Revisa el subtema 3: los algoritmos cuantitativos usan cálculos numéricos; los cualitativos, instrucciones descriptivas como «calentar el agua»."
+            ],
+            [
+                        "Correcto: licuar transforma los ingredientes (entrada) en el jugo (salida); por eso es el proceso.",
+                        "Los ingredientes son la entrada y el vaso de jugo es la salida. Lo que ocurre en medio, la transformación, es el proceso (subtema 5)."
+            ]
+];
+
         // Renderizado del quiz — NO MODIFICAR
         const quizContainer = document.getElementById('quiz-container');
         quizData.forEach((item, index) => {
@@ -743,6 +840,27 @@
         // Agrega aquí el código JavaScript de los elementos interactivos
         // de la sección de Contenido y Actividades.
         // Ejemplos: calculadoras, simuladores, drag & drop, etc.
+
+        // Retroalimentación por pregunta al finalizar la evaluación
+        document.getElementById('submit-quiz-btn').addEventListener('click', () => {
+            quizData.forEach((item, index) => {
+                const opciones = document.querySelectorAll(`.quiz-option[data-question="${index}"]`);
+                const elegida = document.querySelector(`.quiz-option.selected[data-question="${index}"]`);
+                opciones.forEach(o => o.classList.remove('fb-correcta', 'fb-incorrecta'));
+                const bloque = opciones[0].closest('.mb-6');
+                let caja = bloque.querySelector('.fb-explicacion');
+                if (!caja) { caja = document.createElement('div'); caja.setAttribute('role', 'status'); bloque.appendChild(caja); }
+                if (!elegida) {
+                    caja.className = 'fb-explicacion mal';
+                    caja.textContent = 'Sin responder. ' + quizFeedback[index][1];
+                    return;
+                }
+                const acierto = parseInt(elegida.dataset.option) === item.correct;
+                elegida.classList.add(acierto ? 'fb-correcta' : 'fb-incorrecta');
+                caja.className = 'fb-explicacion ' + (acierto ? 'ok' : 'mal');
+                caja.textContent = (acierto ? '✔ ' : '✘ ') + quizFeedback[index][acierto ? 0 : 1];
+            });
+        });
     </script>
 
     <!-- Plugin de accesibilidad — NO MODIFICAR NI MOVER -->
