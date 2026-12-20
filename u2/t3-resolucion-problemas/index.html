@@ -162,6 +162,29 @@
            Agrega aquí los estilos propios de este OVA
            ============================================= */
     </style>
+    <!-- Estilos del puente PSeInt → Python y de la retroalimentación (añadidos; no alteran la plantilla) -->
+    <style>
+        .py-puente { margin-top: 1.5rem; padding: 1rem 1.25rem; border: 1px solid #bbf7d0; border-left: 4px solid #3776ab; border-radius: .5rem; background: #f8fafc; }
+        .py-puente h3 { font-weight: 700; color: #1e3a5f; margin-bottom: .5rem; }
+        .py-puente p { margin: .5rem 0; font-size: .95rem; }
+        .py-puente pre { background: #0f172a; color: #e2e8f0; padding: .9rem 1rem; border-radius: .4rem; overflow-x: auto; font-size: .9rem; line-height: 1.5; }
+        .py-puente code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+        .py-puente p code, .py-puente td code { background: #e2e8f0; padding: 0 .25rem; border-radius: .2rem; font-size: .88em; }
+        .py-predice { background: #fffbeb; border: 1px solid #fde68a; padding: .5rem .75rem; border-radius: .4rem; }
+        .py-boton { display: inline-block; background: #3776ab; color: #fff !important; font-weight: 600; padding: .45rem .9rem; border-radius: .4rem; text-decoration: none; }
+        .py-boton:hover { background: #2b5b84; }
+        .py-boton:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+        .py-nota { font-size: .9rem; color: #334155; }
+        .py-tabla-wrap { overflow-x: auto; }
+        .py-tabla { width: 100%; border-collapse: collapse; font-size: .9rem; }
+        .py-tabla th, .py-tabla td { border: 1px solid #cbd5e1; padding: .45rem .6rem; text-align: left; vertical-align: top; }
+        .py-tabla th { background: #e0f2fe; }
+        .quiz-option.fb-correcta { border-color: #16a34a !important; background: #f0fdf4; }
+        .quiz-option.fb-incorrecta { border-color: #dc2626 !important; background: #fef2f2; }
+        .fb-explicacion { margin-top: .6rem; padding: .6rem .8rem; border-radius: .4rem; font-size: .92rem; }
+        .fb-explicacion.ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
+        .fb-explicacion.mal { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+    </style>
 </head>
 <body class="bg-slate-50">
 
@@ -291,6 +314,21 @@
                                     <p class="text-green-800"><span class="text-xl">➕</span> Una tienda de insumos agrícolas de Montería que registra sus ventas diarias en una lista puede usar este patrón para calcular el total vendido y el promedio por venta.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: patrón de acumulación (total y promedio)">
+                                    <h3>🐍 En Python: patrón de acumulación (total y promedio)</h3>
+                                    <p>Las ventas de un día de la tienda de insumos agrícolas, guardadas en una lista.</p>
+                                    <pre><code>ventas = [85000, 120000, 45000, 210000, 60000]
+total = 0                       # acumulador: inicia en el neutro de la suma
+for venta in ventas:            # recorre la lista, un valor por vuelta
+    total = total + venta
+promedio = total / len(ventas)  # len() cuenta los elementos
+print("Total vendido:", total)
+print("Promedio por venta:", promedio)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> calcula a mano el total y el promedio. ¿Qué pasaría con el promedio si la lista estuviera vacía?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=ventas%20%3D%20%5B85000%2C%20120000%2C%2045000%2C%20210000%2C%2060000%5D%0Atotal%20%3D%200%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20acumulador%3A%20inicia%20en%20el%20neutro%20de%20la%20suma%0Afor%20venta%20in%20ventas%3A%20%20%20%20%20%20%20%20%20%20%20%20%23%20recorre%20la%20lista%2C%20un%20valor%20por%20vuelta%0A%20%20%20%20total%20%3D%20total%20%2B%20venta%0Apromedio%20%3D%20total%20%2F%20len%28ventas%29%20%20%23%20len%28%29%20cuenta%20los%20elementos%0Aprint%28%22Total%20vendido%3A%22%2C%20total%29%0Aprint%28%22Promedio%20por%20venta%3A%22%2C%20promedio%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">En PSeInt recorrerías un arreglo con <em>Para i = 1 Hasta n</em>; en Python, <code>for venta in ventas</code> entrega cada valor sin manejar el índice. Antes de dividir, verifica que haya al menos un dato: dividir entre cero detiene el programa.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -320,6 +358,20 @@
                                     <p class="text-green-800"><span class="text-xl">🔢</span> Una biblioteca municipal de Montería puede usar este patrón para saber cuántos libros de una lista pertenecen a la categoría 'Ciencia Ficción'.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: patrón de conteo condicional">
+                                    <h3>🐍 En Python: patrón de conteo condicional</h3>
+                                    <p>¿Cuántas ventas del día superaron los $100.000?</p>
+                                    <pre><code>ventas = [85000, 120000, 45000, 210000, 60000]
+mayores = 0                     # contador condicional
+for venta in ventas:
+    if venta &gt; 100000:
+        mayores = mayores + 1   # solo suma 1 si se cumple la condición
+print("Ventas mayores a $100.000:", mayores)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿cuántas vueltas da el ciclo y cuántas veces se incrementa <code>mayores</code>? No es lo mismo.</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=ventas%20%3D%20%5B85000%2C%20120000%2C%2045000%2C%20210000%2C%2060000%5D%0Amayores%20%3D%200%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20contador%20condicional%0Afor%20venta%20in%20ventas%3A%0A%20%20%20%20if%20venta%20%3E%20100000%3A%0A%20%20%20%20%20%20%20%20mayores%20%3D%20mayores%20%2B%201%20%20%20%23%20solo%20suma%201%20si%20se%20cumple%20la%20condici%C3%B3n%0Aprint%28%22Ventas%20mayores%20a%20%24100.000%3A%22%2C%20mayores%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">La diferencia con el acumulador está en dos detalles: el incremento va <em>dentro</em> del <code>if</code> y siempre suma 1, no el valor procesado. Si sacas la línea del <code>if</code>, obtendrías un contador simple de vueltas.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -349,6 +401,27 @@
                                     <p class="text-green-800"><span class="text-xl">🔎</span> Detener el bucle en cuanto se encuentra el elemento buscado evita recorrer innecesariamente el resto de la lista, lo que hace la búsqueda más eficiente que un recorrido simple sin condición de parada.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: búsqueda lineal con indicador">
+                                    <h3>🐍 En Python: búsqueda lineal con indicador</h3>
+                                    <p>Busca un código de producto en una lista y se detiene apenas lo encuentra.</p>
+                                    <pre><code>codigos = [1024, 3381, 4507, 2290]
+buscado = 4507
+i = 0                     # índice
+encontrado = False        # indicador (booleano)
+while i &lt; len(codigos) and not encontrado:
+    if codigos[i] == buscado:
+        encontrado = True
+    else:
+        i = i + 1
+if encontrado:
+    print("Código encontrado en la posición", i)
+else:
+    print("El código no está en la lista")</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿cuántas comparaciones hace el programa? ¿Y si buscas 9999, que no está?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=codigos%20%3D%20%5B1024%2C%203381%2C%204507%2C%202290%5D%0Abuscado%20%3D%204507%0Ai%20%3D%200%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20%C3%ADndice%0Aencontrado%20%3D%20False%20%20%20%20%20%20%20%20%23%20indicador%20%28booleano%29%0Awhile%20i%20%3C%20len%28codigos%29%20and%20not%20encontrado%3A%0A%20%20%20%20if%20codigos%5Bi%5D%20%3D%3D%20buscado%3A%0A%20%20%20%20%20%20%20%20encontrado%20%3D%20True%0A%20%20%20%20else%3A%0A%20%20%20%20%20%20%20%20i%20%3D%20i%20%2B%201%0Aif%20encontrado%3A%0A%20%20%20%20print%28%22C%C3%B3digo%20encontrado%20en%20la%20posici%C3%B3n%22%2C%20i%29%0Aelse%3A%0A%20%20%20%20print%28%22El%20c%C3%B3digo%20no%20est%C3%A1%20en%20la%20lista%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">En Python las posiciones empiezan en 0: <code>codigos[0]</code> es el primer elemento. En PSeInt, según el perfil configurado, los arreglos suelen empezar en 1; tenlo presente al traducir la traza.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -378,6 +451,21 @@
                                     <p class="text-green-800"><span class="text-xl">⚙️</span> En la práctica, muchos algoritmos combinan ambas lógicas: por ejemplo, un bucle Para puede recorrer una lista de tamaño conocido mientras que, dentro de él, un bucle Mientras controla la validación de cada dato individual antes de procesarlo.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: Para por fuera, Mientras por dentro">
+                                    <h3>🐍 En Python: Para por fuera, Mientras por dentro</h3>
+                                    <p>Se piden tres notas (número de repeticiones conocido) y cada una se valida hasta que esté entre 0 y 5 (número de intentos desconocido).</p>
+                                    <pre><code>suma = 0
+for k in range(1, 4):                     # se sabe cuántas: 3 notas
+    nota = float(input("Ingrese una nota (0 a 5): "))
+    while nota &lt; 0 or nota &gt; 5:          # no se sabe cuántos intentos
+        nota = float(input("Nota inválida. Ingrese un valor de 0 a 5: "))
+    suma = suma + nota
+print("Promedio:", suma / 3)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> con las entradas 4.5, 7, 3.0 y 2.5 (ya cargadas en Python Tutor), ¿cuántas veces se pide un dato y cuál es el promedio?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=suma%20%3D%200%0Afor%20k%20in%20range%281%2C%204%29%3A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20se%20sabe%20cu%C3%A1ntas%3A%203%20notas%0A%20%20%20%20nota%20%3D%20float%28input%28%22Ingrese%20una%20nota%20%280%20a%205%29%3A%20%22%29%29%0A%20%20%20%20while%20nota%20%3C%200%20or%20nota%20%3E%205%3A%20%20%20%20%20%20%20%20%20%20%23%20no%20se%20sabe%20cu%C3%A1ntos%20intentos%0A%20%20%20%20%20%20%20%20nota%20%3D%20float%28input%28%22Nota%20inv%C3%A1lida.%20Ingrese%20un%20valor%20de%200%20a%205%3A%20%22%29%29%0A%20%20%20%20suma%20%3D%20suma%20%2B%20nota%0Aprint%28%22Promedio%3A%22%2C%20suma%20%2F%203%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%224.5%22%2C%20%227%22%2C%20%223.0%22%2C%20%222.5%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota"><code>float()</code> convierte el texto en número con decimales, necesario para notas como 4.5. El <code>while</code> interno cumple el papel del <em>Repetir</em>: aquí se resolvió leyendo antes del ciclo, otra forma válida de garantizar al menos una lectura.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -414,6 +502,19 @@
                                     <p class="text-green-800"><span class="text-xl">🧩</span> La habilidad para combinar correctamente bucles anidados y validación de datos es lo que distingue a un algoritmo robusto de uno frágil ante datos inesperados.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="En Python: recorrido de una matriz de 4 × 5">
+                                    <h3>🐍 En Python: recorrido de una matriz de 4 × 5</h3>
+                                    <p>Cuenta cuántas veces se ejecuta el bucle interno al recorrer 4 filas y 5 columnas.</p>
+                                    <pre><code>veces = 0
+for fila in range(1, 5):            # bucle externo: 4 filas
+    for columna in range(1, 6):     # bucle interno: 5 columnas
+        veces = veces + 1
+print("El bucle interno se ejecutó", veces, "veces")</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> escribe tu respuesta antes de ejecutar y compárala con la pregunta 5 de la evaluación.</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=veces%20%3D%200%0Afor%20fila%20in%20range%281%2C%205%29%3A%20%20%20%20%20%20%20%20%20%20%20%20%23%20bucle%20externo%3A%204%20filas%0A%20%20%20%20for%20columna%20in%20range%281%2C%206%29%3A%20%20%20%20%20%23%20bucle%20interno%3A%205%20columnas%0A%20%20%20%20%20%20%20%20veces%20%3D%20veces%20%2B%201%0Aprint%28%22El%20bucle%20interno%20se%20ejecut%C3%B3%22%2C%20veces%2C%20%22veces%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">Usa variables de control distintas en cada bucle (<code>fila</code> y <code>columna</code>). Si ambos usaran la misma variable, el bucle interno alteraría la cuenta del externo.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -462,6 +563,20 @@
                         </div>
                     </div>
 
+                    <div class="bg-white border-l-4 border-green-500 rounded-lg shadow-sm p-6">
+                        <h3 class="text-xl font-bold text-green-700 mb-3">🐍 Paso siguiente: de PSeInt a Python</h3>
+                        <p class="mb-4 text-slate-700 leading-relaxed">
+                            Cuando tu pseudocódigo funcione, tradúcelo a Python usando <a class="underline text-green-700" href="../t1-bucles-iterativos/">la tabla de equivalencias del Tema 1</a> (Contenido, subtema 5) y los ejemplos en Python de este OVA y ejecútalo paso a paso en <a class="underline text-green-700" href="https://pythontutor.com/visualize.html#mode=edit" target="_blank" rel="noopener">Python Tutor</a>. Anota en tu cuaderno si la salida coincide con la que predijiste.
+                        </p>
+                        <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
+                            <p class="text-sm text-green-800 mb-2">
+                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el tutor enlazado en el aula de Moodle. Te orienta con preguntas y pistas, pero no te entrega el código completo.
+                            </p>
+                            <p class="text-sm text-green-800">
+                                <span class="font-bold">📝 Declaración:</span> al entregar, indica si usaste el tutor de IA y para qué (por ejemplo: «le pedí una pista para la condición del ciclo»).
+                            </p>
+                        </div>
+                    </div>
                     <!-- [FIN CONTENIDO — ACTIVIDADES] -->
 
                 </div>
@@ -670,6 +785,30 @@
             }
         ];
 
+        // Retroalimentación por pregunta: [si acierta, si falla]
+        const quizFeedback = [
+            [
+                        "Correcto: el acumulador suma los valores procesados; el contador condicional aumenta en 1 solo cuando la condición es verdadera.",
+                        "Revisa los subtemas 1 y 2: la diferencia está en qué se suma (el valor o una unidad) y cuándo (siempre o solo si se cumple la condición). Ambos pueden iniciar en 0 y usarse con cualquier tipo de ciclo."
+            ],
+            [
+                        "Correcto: contar los libros de una categoría es conteo condicional; sumar las páginas de todos es acumulación. Ambos caben en el mismo recorrido.",
+                        "Separa las dos preguntas del problema: «cuántos cumplen» pide un contador condicional y «total de» pide un acumulador. La búsqueda lineal sirve para saber si un elemento existe."
+            ],
+            [
+                        "Correcto: al detenerse en la coincidencia, el algoritmo no compara los elementos restantes, lo que ahorra trabajo, sobre todo en listas largas.",
+                        "El resultado puede ser el mismo, pero no el trabajo: sin condición de parada se recorre toda la lista aunque el elemento ya se haya hallado. Revisa el subtema 3."
+            ],
+            [
+                        "Correcto: la validación necesita pedir el dato al menos una vez, y eso es justo lo que garantiza Repetir. En Python se logra con while True y break, o leyendo antes del while.",
+                        "Piensa en el orden: para validar un dato primero hay que pedirlo. Repetir ejecuta el bloque antes de evaluar la condición; Mientras la evalúa antes de entrar."
+            ],
+            [
+                        "Correcto: por cada una de las 4 filas, el bucle interno recorre las 5 columnas: 4 × 5 = 20 ejecuciones.",
+                        "El bucle interno se ejecuta completo en cada vuelta del externo. Multiplica filas por columnas (4 × 5), no las sumes (4 + 5)."
+            ]
+];
+
         // Renderizado del quiz — NO MODIFICAR
         const quizContainer = document.getElementById('quiz-container');
         quizData.forEach((item, index) => {
@@ -746,6 +885,27 @@
         // Agrega aquí el código JavaScript de los elementos interactivos
         // de la sección de Contenido y Actividades.
         // Ejemplos: calculadoras, simuladores, drag & drop, etc.
+
+        // Retroalimentación por pregunta al finalizar la evaluación
+        document.getElementById('submit-quiz-btn').addEventListener('click', () => {
+            quizData.forEach((item, index) => {
+                const opciones = document.querySelectorAll(`.quiz-option[data-question="${index}"]`);
+                const elegida = document.querySelector(`.quiz-option.selected[data-question="${index}"]`);
+                opciones.forEach(o => o.classList.remove('fb-correcta', 'fb-incorrecta'));
+                const bloque = opciones[0].closest('.mb-6');
+                let caja = bloque.querySelector('.fb-explicacion');
+                if (!caja) { caja = document.createElement('div'); caja.setAttribute('role', 'status'); bloque.appendChild(caja); }
+                if (!elegida) {
+                    caja.className = 'fb-explicacion mal';
+                    caja.textContent = 'Sin responder. ' + quizFeedback[index][1];
+                    return;
+                }
+                const acierto = parseInt(elegida.dataset.option) === item.correct;
+                elegida.classList.add(acierto ? 'fb-correcta' : 'fb-incorrecta');
+                caja.className = 'fb-explicacion ' + (acierto ? 'ok' : 'mal');
+                caja.textContent = (acierto ? '✔ ' : '✘ ') + quizFeedback[index][acierto ? 0 : 1];
+            });
+        });
     </script>
 
     <!-- Plugin de accesibilidad — NO MODIFICAR NI MOVER -->
