@@ -9,9 +9,11 @@ Sitio publicado: https://cristian-rev.github.io/fundamentos-programacion/
 ```
 index.html                     Portada del curso (unidades y temas)
 comun/                         Recursos compartidos por todos los OVA (estilos y logotipo)
+u1/t1 … u1/t3                  Unidad 1: concepto de algoritmo, análisis de problemas, estructuras secuenciales y condicionales
 u2/t1-bucles-iterativos/       Unidad 2, Tema 1: Bucles iterativos
 u2/t2-control-ciclos/          Unidad 2, Tema 2: Control de ciclos
 u2/t3-resolucion-problemas/    Unidad 2, Tema 3: Resolución de problemas con ciclos (OVA y guía en PDF)
+u3/t1 … u3/t3                  Unidad 3: estándares de representación, pruebas de escritorio, modularidad y patrones
 ```
 
 Cada tema tiene su `index.html` y su carpeta `img/`. Los estilos (`comun/tailwind.css`) y el logotipo están en `comun/`; un cambio allí se aplica a todos los OVA.
