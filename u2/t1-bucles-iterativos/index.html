@@ -162,6 +162,29 @@
            Agrega aquí los estilos propios de este OVA
            ============================================= */
     </style>
+    <!-- Estilos del puente PSeInt → Python y de la retroalimentación (añadidos; no alteran la plantilla) -->
+    <style>
+        .py-puente { margin-top: 1.5rem; padding: 1rem 1.25rem; border: 1px solid #bbf7d0; border-left: 4px solid #3776ab; border-radius: .5rem; background: #f8fafc; }
+        .py-puente h3 { font-weight: 700; color: #1e3a5f; margin-bottom: .5rem; }
+        .py-puente p { margin: .5rem 0; font-size: .95rem; }
+        .py-puente pre { background: #0f172a; color: #e2e8f0; padding: .9rem 1rem; border-radius: .4rem; overflow-x: auto; font-size: .9rem; line-height: 1.5; }
+        .py-puente code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+        .py-puente p code, .py-puente td code { background: #e2e8f0; padding: 0 .25rem; border-radius: .2rem; font-size: .88em; }
+        .py-predice { background: #fffbeb; border: 1px solid #fde68a; padding: .5rem .75rem; border-radius: .4rem; }
+        .py-boton { display: inline-block; background: #3776ab; color: #fff !important; font-weight: 600; padding: .45rem .9rem; border-radius: .4rem; text-decoration: none; }
+        .py-boton:hover { background: #2b5b84; }
+        .py-boton:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+        .py-nota { font-size: .9rem; color: #334155; }
+        .py-tabla-wrap { overflow-x: auto; }
+        .py-tabla { width: 100%; border-collapse: collapse; font-size: .9rem; }
+        .py-tabla th, .py-tabla td { border: 1px solid #cbd5e1; padding: .45rem .6rem; text-align: left; vertical-align: top; }
+        .py-tabla th { background: #e0f2fe; }
+        .quiz-option.fb-correcta { border-color: #16a34a !important; background: #f0fdf4; }
+        .quiz-option.fb-incorrecta { border-color: #dc2626 !important; background: #fef2f2; }
+        .fb-explicacion { margin-top: .6rem; padding: .6rem .8rem; border-radius: .4rem; font-size: .92rem; }
+        .fb-explicacion.ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
+        .fb-explicacion.mal { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+    </style>
 </head>
 <body class="bg-slate-50">
 
@@ -339,6 +362,17 @@
                                     <p class="text-green-800"><span class="text-xl">🔢</span> En este ejemplo, i inicia en 1, la condición de fin es 'Hasta 10' y el actualizador incrementa i de uno en uno, por lo que el ciclo ejecuta diez repeticiones mostrando 5 x 1 = 5 hasta 5 x 10 = 50.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="Ahora en Python: el ciclo Para es &lt;code&gt;for&lt;/code&gt;">
+                                    <h3>🐍 Ahora en Python: el ciclo Para es <code>for</code></h3>
+                                    <p>La misma tabla del 5 de la figura anterior, escrita en Python. Compara cada línea con el pseudocódigo.</p>
+                                    <pre><code># Tabla de multiplicar del 5
+for i in range(1, 11):    # i toma los valores 1, 2, ..., 10
+    print("5 x", i, "=", 5 * i)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> escribe en tu cuaderno cuántas líneas se mostrarán y cuál será la última. Luego compruébalo.</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=%23%20Tabla%20de%20multiplicar%20del%205%0Afor%20i%20in%20range%281%2C%2011%29%3A%20%20%20%20%23%20i%20toma%20los%20valores%201%2C%202%2C%20...%2C%2010%0A%20%20%20%20print%28%225%20x%22%2C%20i%2C%20%22%3D%22%2C%205%20%2A%20i%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota"><strong>Ojo con el límite:</strong> en PSeInt, <em>Hasta 10</em> incluye el 10; en Python, <code>range(1, 11)</code> se detiene <em>antes</em> del 11. El paso va como tercer valor: <em>Con Paso 2</em> equivale a <code>range(1, 11, 2)</code>. En Python, la sangría (los cuatro espacios) marca qué instrucciones se repiten; no existe <em>FinPara</em>.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -375,6 +409,18 @@
                                     </div>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="Ahora en Python: el ciclo Mientras es &lt;code&gt;while&lt;/code&gt;">
+                                    <h3>🐍 Ahora en Python: el ciclo Mientras es <code>while</code></h3>
+                                    <p>El ejemplo de imprimir del 1 al 5, traducido línea por línea.</p>
+                                    <pre><code>i = 1
+while i &lt;= 5:
+    print("Número:", i)
+    i = i + 1</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿qué valor tendrá <code>i</code> cuando el ciclo termine? ¿Qué pasaría si borras la línea <code>i = i + 1</code>?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=i%20%3D%201%0Awhile%20i%20%3C%3D%205%3A%0A%20%20%20%20print%28%22N%C3%BAmero%3A%22%2C%20i%29%0A%20%20%20%20i%20%3D%20i%20%2B%201&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">La asignación <code>i &lt;- 1</code> de PSeInt se escribe <code>i = 1</code> en Python. Si el valor de la condición nunca cambia, el ciclo no termina: es el <strong>bucle infinito</strong>, el error más común con <code>while</code>.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -415,6 +461,19 @@
                                     <p class="text-green-800"><span class="text-xl">✅</span> Este tipo de ciclo es especialmente útil para validar entradas del usuario o procesos que deben ejecutarse al menos una vez antes de verificar una condición.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="Ahora en Python: no hay Repetir, se construye con &lt;code&gt;while True&lt;/code&gt;">
+                                    <h3>🐍 Ahora en Python: no hay Repetir, se construye con <code>while True</code></h3>
+                                    <p>Python no tiene una instrucción <em>Repetir</em>. Se logra el mismo efecto (ejecutar al menos una vez) con un ciclo que siempre entra y una salida con <code>break</code> cuando la condición se cumple.</p>
+                                    <pre><code>while True:
+    numero = int(input("Ingrese un número mayor que cero: "))
+    if numero &gt; 0:        # equivale a "Hasta Que número &gt; 0"
+        break             # sale del ciclo
+print("Número válido ingresado:", numero)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> si el usuario escribe -3, luego 0 y luego 7, ¿cuántas veces se pide el número? En Python Tutor ya están cargadas esas tres entradas.</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=while%20True%3A%0A%20%20%20%20numero%20%3D%20int%28input%28%22Ingrese%20un%20n%C3%BAmero%20mayor%20que%20cero%3A%20%22%29%29%0A%20%20%20%20if%20numero%20%3E%200%3A%20%20%20%20%20%20%20%20%23%20equivale%20a%20%22Hasta%20Que%20n%C3%BAmero%20%3E%200%22%0A%20%20%20%20%20%20%20%20break%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20sale%20del%20ciclo%0Aprint%28%22N%C3%BAmero%20v%C3%A1lido%20ingresado%3A%22%2C%20numero%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%22-3%22%2C%20%220%22%2C%20%227%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota"><em>Hasta Que</em> repite mientras la condición sea <strong>falsa</strong>; <em>Mientras Que</em> repite mientras sea <strong>verdadera</strong>. Por eso, al traducir, la condición del <code>if ... break</code> es la condición de salida.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -444,6 +503,21 @@
                                     <p class="text-green-800"><span class="text-xl">🎯</span> Reconocer qué tipo de bucle usar es tan importante como saber escribir su sintaxis: una elección incorrecta puede generar bucles infinitos o resultados inesperados.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="Equivalencias entre PSeInt y Python">
+                                    <h3>🐍 Equivalencias PSeInt → Python</h3>
+                                    <div class="py-tabla-wrap">
+                                    <table class="py-tabla">
+                                        <thead><tr><th scope="col">Situación</th><th scope="col">PSeInt</th><th scope="col">Python</th></tr></thead>
+                                        <tbody>
+                                            <tr><td>Número de repeticiones conocido</td><td>Para i = 1 Hasta n Con Paso 1 Hacer … FinPara</td><td><code>for i in range(1, n + 1):</code></td></tr>
+                                            <tr><td>Repetir mientras se cumpla una condición</td><td>Mientras cond Hacer … FinMientras</td><td><code>while cond:</code></td></tr>
+                                            <tr><td>Ejecutar al menos una vez</td><td>Repetir … Hasta Que cond</td><td><code>while True:</code> … <code>if cond: break</code></td></tr>
+                                            <tr><td>Fin del bloque</td><td>FinPara / FinMientras</td><td>Fin de la sangría</td></tr>
+                                        </tbody>
+                                    </table>
+                                    </div>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -492,6 +566,20 @@
                         </div>
                     </div>
 
+                    <div class="bg-white border-l-4 border-green-500 rounded-lg shadow-sm p-6">
+                        <h3 class="text-xl font-bold text-green-700 mb-3">🐍 Paso siguiente: de PSeInt a Python</h3>
+                        <p class="mb-4 text-slate-700 leading-relaxed">
+                            Cuando tu pseudocódigo funcione, tradúcelo a Python usando la tabla de equivalencias del Contenido (subtema 5) y ejecútalo paso a paso en <a class="underline text-green-700" href="https://pythontutor.com/visualize.html#mode=edit" target="_blank" rel="noopener">Python Tutor</a>. Anota en tu cuaderno si la salida coincide con la que predijiste.
+                        </p>
+                        <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
+                            <p class="text-sm text-green-800 mb-2">
+                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el tutor enlazado en el aula de Moodle. Te orienta con preguntas y pistas, pero no te entrega el código completo.
+                            </p>
+                            <p class="text-sm text-green-800">
+                                <span class="font-bold">📝 Declaración:</span> al entregar, indica si usaste el tutor de IA y para qué (por ejemplo: «le pedí una pista para la condición del ciclo»).
+                            </p>
+                        </div>
+                    </div>
                     <!-- [FIN CONTENIDO — ACTIVIDADES] -->
 
                 </div>
@@ -693,6 +781,30 @@
             }
         ];
 
+        // Retroalimentación por pregunta: [si acierta, si falla]
+        const quizFeedback = [
+            [
+                        "Correcto: iterar es repetir un bloque de instrucciones de forma controlada hasta que se cumpla una condición o se complete un número de repeticiones.",
+                        "Revisa el subtema 1: la iteración consiste en repetir instrucciones de forma controlada. Ejecutar algo una sola vez es secuencial, y declarar variables o comparar valores no implica repetir nada."
+            ],
+            [
+                        "Correcto: i toma los valores 1, 2, 3, 4 y 5, así que el ciclo se ejecuta 5 veces y la última línea corresponde a i = 5 (3 × 5 = 15). En Python sería range(1, 6).",
+                        "Haz la prueba de escritorio: anota i en cada vuelta. «Hasta 5» incluye el 5, así que hay 5 vueltas y la última usa i = 5. Error frecuente: contar una vuelta de más o de menos en los extremos."
+            ],
+            [
+                        "Correcto: x vale 1, 2, 3 y 4 mientras x <= 4; al llegar a 5 la condición es falsa y el ciclo termina sin imprimir el 5.",
+                        "Sigue el valor de x: se imprime y luego aumenta. Con x = 4 la condición aún es verdadera; con x = 5 deja de serlo. El ciclo no es infinito porque x cambia en cada vuelta."
+            ],
+            [
+                        "Correcto: la condición se evalúa al final del bloque, por eso el ciclo se ejecuta al menos una vez. En Python se construye con while True y break.",
+                        "Revisa el subtema 4: en Repetir la condición va al final, así que el bloque se ejecuta al menos una vez. Evaluar la condición antes de entrar es propio del ciclo Mientras."
+            ],
+            [
+                        "Correcto: cuando no se conoce el número de repeticiones y el ciclo depende de una condición, se usa Mientras (while en Python).",
+                        "El ciclo Para sirve cuando el número de repeticiones se conoce de antemano. Si depende de una condición, corresponde Mientras. Un Si-Entonces decide, pero no repite."
+            ]
+];
+
         // Renderizado del quiz — NO MODIFICAR
         const quizContainer = document.getElementById('quiz-container');
         quizData.forEach((item, index) => {
@@ -769,6 +881,27 @@
         // Agrega aquí el código JavaScript de los elementos interactivos
         // de la sección de Contenido y Actividades.
         // Ejemplos: calculadoras, simuladores, drag & drop, etc.
+
+        // Retroalimentación por pregunta al finalizar la evaluación
+        document.getElementById('submit-quiz-btn').addEventListener('click', () => {
+            quizData.forEach((item, index) => {
+                const opciones = document.querySelectorAll(`.quiz-option[data-question="${index}"]`);
+                const elegida = document.querySelector(`.quiz-option.selected[data-question="${index}"]`);
+                opciones.forEach(o => o.classList.remove('fb-correcta', 'fb-incorrecta'));
+                const bloque = opciones[0].closest('.mb-6');
+                let caja = bloque.querySelector('.fb-explicacion');
+                if (!caja) { caja = document.createElement('div'); caja.setAttribute('role', 'status'); bloque.appendChild(caja); }
+                if (!elegida) {
+                    caja.className = 'fb-explicacion mal';
+                    caja.textContent = 'Sin responder. ' + quizFeedback[index][1];
+                    return;
+                }
+                const acierto = parseInt(elegida.dataset.option) === item.correct;
+                elegida.classList.add(acierto ? 'fb-correcta' : 'fb-incorrecta');
+                caja.className = 'fb-explicacion ' + (acierto ? 'ok' : 'mal');
+                caja.textContent = (acierto ? '✔ ' : '✘ ') + quizFeedback[index][acierto ? 0 : 1];
+            });
+        });
     </script>
 
     <!-- Plugin de accesibilidad — NO MODIFICAR NI MOVER -->

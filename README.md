@@ -21,6 +21,7 @@ Cada tema tiene su `index.html` y su carpeta `img/`. Los estilos (`comun/tailwin
 | Etiqueta | Contenido |
 |---|---|
 | `v1.0` | OVA de la Unidad 2 en su versión original, reorganizados en este repositorio |
+| `v1.1` (en curso) | Tema 1: puente PSeInt → Python con enlaces a Python Tutor, retroalimentación por pregunta en la evaluación, orientación sobre el tutor de IA y declaración de uso |
 
 Las mejoras derivadas de la validación se registran como *issues* y se cierran con el cambio que las resuelve.
 
