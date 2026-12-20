@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fundamentos de Programación · Objetos Virtuales de Aprendizaje</title>
+<style>
+  :root { --verde: #15803d; --verde-claro: #f0fdf4; --borde: #bbf7d0; --texto: #1e293b; --suave: #475569; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); background: #f9fafb; line-height: 1.55; }
+  header { background: #fff; border-bottom: 4px solid var(--verde); }
+  .envoltura { max-width: 960px; margin: 0 auto; padding: 1.5rem 1.25rem; }
+  .cabecera { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+  .cabecera img { width: 84px; height: 84px; object-fit: contain; border-radius: 50%; border: 2px solid var(--verde); padding: 6px; background: #fff; }
+  h1 { margin: 0; font-size: 1.6rem; }
+  .sub { margin: .25rem 0 0; color: var(--suave); font-size: .95rem; }
+  h2 { font-size: 1.2rem; margin: 2rem 0 .25rem; color: var(--verde); }
+  .ra { margin: 0 0 1rem; color: var(--suave); font-size: .92rem; }
+  .temas { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .tema { background: #fff; border: 1px solid var(--borde); border-radius: 12px; padding: 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .5rem; }
+  .tema h3 { margin: 0; font-size: 1.02rem; }
+  .tema p { margin: 0; font-size: .9rem; color: var(--suave); flex: 1; }
+  .acciones { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .4rem; }
+  .boton { display: inline-block; padding: .5rem .9rem; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: .88rem; }
+  .boton.primario { background: var(--verde); color: #fff; }
+  .boton.secundario { background: var(--verde-claro); color: var(--verde); border: 1px solid var(--borde); }
+  .boton:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+  .pendiente { background: var(--verde-claro); border: 1px dashed var(--borde); border-radius: 12px; padding: 1rem 1.2rem; font-size: .9rem; color: var(--suave); }
+  footer { margin-top: 2.5rem; border-top: 1px solid #e2e8f0; font-size: .82rem; color: var(--suave); }
+  footer a { color: var(--verde); }
+</style>
+</head>
+<body>
+<header>
+  <div class="envoltura cabecera">
+    <img src="comun/logo.webp" alt="Logotipo de los objetos virtuales de aprendizaje">
+    <div>
+      <h1>Fundamentos de Programación</h1>
+      <p class="sub">Técnico Profesional en Programación Web · Universidad de Córdoba, sede Lorica<br>Objetos virtuales de aprendizaje (OVA) y guías del curso</p>
+    </div>
+  </div>
+</header>
+
+<main class="envoltura">
+  <h2>Unidad 1. Fundamentos de la lógica de programación</h2>
+  <div class="pendiente">Los OVA de esta unidad se incorporarán al repositorio en una próxima versión.</div>
+
+  <h2>Unidad 2. Estructuras de control iterativas</h2>
+  <p class="ra">RA2. Desarrollar algoritmos iterativos que resuelvan problemas mediante la aplicación de bucles y estructuras de control repetitivas.</p>
+  <div class="temas">
+    <article class="tema">
+      <h3>Tema 1. Bucles iterativos</h3>
+      <p>Concepto de iteración; ciclos Para, Mientras y Repetir Mientras Que; criterios para elegir el bucle adecuado.</p>
+      <div class="acciones"><a class="boton primario" href="u2/t1-bucles-iterativos/">Abrir OVA</a></div>
+    </article>
+    <article class="tema">
+      <h3>Tema 2. Control de ciclos</h3>
+      <p>Contador, acumulador y centinela; rango y paso de la iteración; bucles anidados.</p>
+      <div class="acciones"><a class="boton primario" href="u2/t2-control-ciclos/">Abrir OVA</a></div>
+    </article>
+    <article class="tema">
+      <h3>Tema 3. Resolución de problemas con ciclos</h3>
+      <p>Patrones de acumulación, conteo y búsqueda lineal; selección de la estructura adecuada; validación de datos.</p>
+      <div class="acciones">
+        <a class="boton primario" href="u2/t3-resolucion-problemas/">Abrir OVA</a>
+        <a class="boton secundario" href="u2/t3-resolucion-problemas/Guia_U2_T3_Resolucion_Problemas_Ciclos.pdf">Guía en PDF</a>
+      </div>
+    </article>
+  </div>
+
+  <h2>Unidad 3. Representación y validación de algoritmos</h2>
+  <div class="pendiente">Los OVA de esta unidad se incorporarán al repositorio en una próxima versión.</div>
+</main>
+
+<footer>
+  <div class="envoltura">
+    Contenido: Ing. Cristian Camilo Revueltas Correa. Plantilla y diseño de los OVA: Centro de Innovación en TIC para el apoyo de la Docencia (CINTIA), Universidad de Córdoba.
+  </div>
+</footer>
+</body>
+</html>
