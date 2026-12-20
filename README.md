@@ -23,7 +23,8 @@ Cada tema tiene su `index.html` y su carpeta `img/`. Los estilos (`comun/tailwin
 | Etiqueta | Contenido |
 |---|---|
 | `v1.0` | OVA de la Unidad 2 en su versión original, reorganizados en este repositorio |
-| `v1.1` | Temas 1, 2 y 3: puente PSeInt → Python con enlaces a Python Tutor, retroalimentación por pregunta en la evaluación, orientación sobre el tutor de IA y declaración de uso |
+| `v1.1` | Unidad 2, temas 1, 2 y 3: puente PSeInt → Python con enlaces a Python Tutor, retroalimentación por pregunta en la evaluación, orientación sobre el tutor de IA y declaración de uso |
+| `v1.2` | Unidades 1 y 3: seis OVA reconstruidos en la plantilla CINTIA con las mismas mejoras (ejemplos en Python, Python Tutor, retroalimentación por pregunta, tutor de IA) |
 
 Las mejoras derivadas de la validación se registran como *issues* y se cierran con el cambio que las resuelve.
 
