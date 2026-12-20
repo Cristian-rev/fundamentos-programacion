@@ -162,6 +162,29 @@
            Agrega aquí los estilos propios de este OVA
            ============================================= */
     </style>
+    <!-- Estilos del puente PSeInt → Python y de la retroalimentación (añadidos; no alteran la plantilla) -->
+    <style>
+        .py-puente { margin-top: 1.5rem; padding: 1rem 1.25rem; border: 1px solid #bbf7d0; border-left: 4px solid #3776ab; border-radius: .5rem; background: #f8fafc; }
+        .py-puente h3 { font-weight: 700; color: #1e3a5f; margin-bottom: .5rem; }
+        .py-puente p { margin: .5rem 0; font-size: .95rem; }
+        .py-puente pre { background: #0f172a; color: #e2e8f0; padding: .9rem 1rem; border-radius: .4rem; overflow-x: auto; font-size: .9rem; line-height: 1.5; }
+        .py-puente code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+        .py-puente p code, .py-puente td code { background: #e2e8f0; padding: 0 .25rem; border-radius: .2rem; font-size: .88em; }
+        .py-predice { background: #fffbeb; border: 1px solid #fde68a; padding: .5rem .75rem; border-radius: .4rem; }
+        .py-boton { display: inline-block; background: #3776ab; color: #fff !important; font-weight: 600; padding: .45rem .9rem; border-radius: .4rem; text-decoration: none; }
+        .py-boton:hover { background: #2b5b84; }
+        .py-boton:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+        .py-nota { font-size: .9rem; color: #334155; }
+        .py-tabla-wrap { overflow-x: auto; }
+        .py-tabla { width: 100%; border-collapse: collapse; font-size: .9rem; }
+        .py-tabla th, .py-tabla td { border: 1px solid #cbd5e1; padding: .45rem .6rem; text-align: left; vertical-align: top; }
+        .py-tabla th { background: #e0f2fe; }
+        .quiz-option.fb-correcta { border-color: #16a34a !important; background: #f0fdf4; }
+        .quiz-option.fb-incorrecta { border-color: #dc2626 !important; background: #fef2f2; }
+        .fb-explicacion { margin-top: .6rem; padding: .6rem .8rem; border-radius: .4rem; font-size: .92rem; }
+        .fb-explicacion.ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
+        .fb-explicacion.mal { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+    </style>
 </head>
 <body class="bg-slate-50">
 
@@ -306,6 +329,18 @@
                                     <p class="text-green-800"><span class="text-xl">🔢</span> El programa ejecuta cinco iteraciones (para los valores 0, 1, 2, 3 y 4). En cada repetición, el valor de contador se incrementa en 1 y se muestra en pantalla hasta que deja de cumplirse la condición contador < 5.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="Ahora en Python: el contador">
+                                    <h3>🐍 Ahora en Python: el contador</h3>
+                                    <p>El mismo ciclo controlado por contador, línea por línea.</p>
+                                    <pre><code>contador = 0
+while contador &lt; 5:
+    print("Iteración número:", contador)
+    contador = contador + 1    # también se escribe contador += 1</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿cuántas líneas se mostrarán y cuál será el último número? ¿Qué valor tendrá <code>contador</code> al salir del ciclo?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=contador%20%3D%200%0Awhile%20contador%20%3C%205%3A%0A%20%20%20%20print%28%22Iteraci%C3%B3n%20n%C3%BAmero%3A%22%2C%20contador%29%0A%20%20%20%20contador%20%3D%20contador%20%2B%201%20%20%20%20%23%20tambi%C3%A9n%20se%20escribe%20contador%20%2B%3D%201&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">En Python no se declara el tipo: <em>Definir contador Como Entero</em> desaparece y basta con <code>contador = 0</code>. El patrón es el mismo: inicializar antes del ciclo, verificar en la condición y actualizar dentro del bloque.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -346,6 +381,19 @@
                                     <p class="text-green-800"><span class="text-xl">➕</span> Es fundamental inicializar el acumulador en 0 antes de entrar al ciclo, ya que servirá como base para las operaciones que se realicen dentro de él.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="Ahora en Python: el acumulador">
+                                    <h3>🐍 Ahora en Python: el acumulador</h3>
+                                    <p>La suma de tres números leídos por teclado.</p>
+                                    <pre><code>suma = 0
+for i in range(1, 4):
+    numero = int(input("Ingrese un número: "))
+    suma = suma + numero    # también: suma += numero
+print("La suma total es:", suma)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> con las entradas 4, 7 y 9 (ya cargadas en Python Tutor), anota el valor de <code>suma</code> después de cada vuelta.</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=suma%20%3D%200%0Afor%20i%20in%20range%281%2C%204%29%3A%0A%20%20%20%20numero%20%3D%20int%28input%28%22Ingrese%20un%20n%C3%BAmero%3A%20%22%29%29%0A%20%20%20%20suma%20%3D%20suma%20%2B%20numero%20%20%20%20%23%20tambi%C3%A9n%3A%20suma%20%2B%3D%20numero%0Aprint%28%22La%20suma%20total%20es%3A%22%2C%20suma%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%224%22%2C%20%227%22%2C%20%229%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota"><code>input()</code> devuelve texto; <code>int()</code> lo convierte en número. Sin esa conversión, Python uniría los textos («4» + «7» = «47») en lugar de sumarlos.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -382,6 +430,20 @@
                                     <p class="text-green-800"><span class="text-xl">🚩</span> El uso de un centinela permite procesar cantidades variables de datos sin necesidad de fijar un límite previo, lo que lo hace muy útil en tareas como la lectura de registros o el ingreso de información por teclado.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="Ahora en Python: el centinela">
+                                    <h3>🐍 Ahora en Python: el centinela</h3>
+                                    <p>Suma números hasta que el usuario escribe -1.</p>
+                                    <pre><code>suma = 0
+numero = int(input("Ingrese un número (-1 para terminar): "))
+while numero != -1:
+    suma = suma + numero
+    numero = int(input("Ingrese otro número (-1 para terminar): "))
+print("La suma total es:", suma)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> si el usuario escribe 5, 3, 2 y -1 (ya cargados en Python Tutor), ¿cuál es la suma final? ¿Se suma el -1?</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=suma%20%3D%200%0Anumero%20%3D%20int%28input%28%22Ingrese%20un%20n%C3%BAmero%20%28-1%20para%20terminar%29%3A%20%22%29%29%0Awhile%20numero%20%21%3D%20-1%3A%0A%20%20%20%20suma%20%3D%20suma%20%2B%20numero%0A%20%20%20%20numero%20%3D%20int%28input%28%22Ingrese%20otro%20n%C3%BAmero%20%28-1%20para%20terminar%29%3A%20%22%29%29%0Aprint%28%22La%20suma%20total%20es%3A%22%2C%20suma%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%225%22%2C%20%223%22%2C%20%222%22%2C%20%22-1%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">El operador <em>&lt;&gt;</em> de PSeInt se escribe <code>!=</code> en Python. Observa la <strong>lectura antes del ciclo</strong>: si se omite, la condición no tiene un valor que evaluar en la primera vuelta.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -414,6 +476,21 @@
                                     <p class="text-green-800"><span class="text-xl">📐</span> Un paso positivo hace que la variable de control aumente en cada iteración, mientras que un paso negativo hace que disminuya, permitiendo generar secuencias crecientes o decrecientes controladas.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="Ahora en Python: rango y paso con &lt;code&gt;range()&lt;/code&gt;">
+                                    <h3>🐍 Ahora en Python: rango y paso con <code>range()</code></h3>
+                                    <p>Los dos ejemplos de rango, ascendente y descendente.</p>
+                                    <pre><code># Ascendente: 1, 3, 5, 7
+for i in range(1, 9, 2):
+    print("Valor de i:", i)
+
+# Descendente: 8, 6, 4, 2
+for i in range(8, 0, -2):
+    print("Valor de i:", i)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿qué imprimiría <code>range(1, 8, 2)</code>? ¿Y <code>range(8, 1, -2)</code>? Compruébalo cambiando el código en Python Tutor.</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=%23%20Ascendente%3A%201%2C%203%2C%205%2C%207%0Afor%20i%20in%20range%281%2C%209%2C%202%29%3A%0A%20%20%20%20print%28%22Valor%20de%20i%3A%22%2C%20i%29%0A%0A%23%20Descendente%3A%208%2C%206%2C%204%2C%202%0Afor%20i%20in%20range%288%2C%200%2C%20-2%29%3A%0A%20%20%20%20print%28%22Valor%20de%20i%3A%22%2C%20i%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota"><code>range(inicio, fin, paso)</code> se detiene <em>antes</em> de <code>fin</code>. Por eso <em>Hasta 8</em> se traduce con fin 9 y, en el descendente, <em>Hasta 1</em> se traduce con fin 0.</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -450,6 +527,18 @@
                                     <p class="text-green-800"><span class="text-xl">⚠️</span> El uso de bucles anidados debe planificarse cuidadosamente, ya que el número total de ejecuciones aumenta proporcionalmente con la cantidad de repeticiones internas.</p>
                                 </div>
 
+                                                            <!-- [PUENTE PSEINT → PYTHON] -->
+                                <section class="py-puente" aria-label="Ahora en Python: bucles anidados">
+                                    <h3>🐍 Ahora en Python: bucles anidados</h3>
+                                    <p>Las tablas de multiplicar anidadas del ejemplo.</p>
+                                    <pre><code>for i in range(1, 3):          # bucle externo: i = 1, 2
+    for j in range(1, 4):      # bucle interno: j = 1, 2, 3
+        resultado = i * j
+        print(i, "x", j, "=", resultado)</code></pre>
+                                    <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿cuántas líneas se imprimirán en total? Escribe la primera y la última antes de ejecutar.</p>
+                                    <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=for%20i%20in%20range%281%2C%203%29%3A%20%20%20%20%20%20%20%20%20%20%23%20bucle%20externo%3A%20i%20%3D%201%2C%202%0A%20%20%20%20for%20j%20in%20range%281%2C%204%29%3A%20%20%20%20%20%20%23%20bucle%20interno%3A%20j%20%3D%201%2C%202%2C%203%0A%20%20%20%20%20%20%20%20resultado%20%3D%20i%20%2A%20j%0A%20%20%20%20%20%20%20%20print%28i%2C%20%22x%22%2C%20j%2C%20%22%3D%22%2C%20resultado%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
+                                    <p class="py-nota">En Python, el anidamiento se ve en la sangría: el bucle interno va cuatro espacios más adentro que el externo. Total de vueltas del interno = vueltas del externo × vueltas del interno (2 × 3 = 6).</p>
+                                </section>
                             </div>
                         </div>
                     </div>
@@ -498,6 +587,20 @@
                         </div>
                     </div>
 
+                    <div class="bg-white border-l-4 border-green-500 rounded-lg shadow-sm p-6">
+                        <h3 class="text-xl font-bold text-green-700 mb-3">🐍 Paso siguiente: de PSeInt a Python</h3>
+                        <p class="mb-4 text-slate-700 leading-relaxed">
+                            Cuando tu pseudocódigo funcione, tradúcelo a Python usando <a class="underline text-green-700" href="../t1-bucles-iterativos/">la tabla de equivalencias del Tema 1</a> (Contenido, subtema 5) y los ejemplos en Python de este OVA y ejecútalo paso a paso en <a class="underline text-green-700" href="https://pythontutor.com/visualize.html#mode=edit" target="_blank" rel="noopener">Python Tutor</a>. Anota en tu cuaderno si la salida coincide con la que predijiste.
+                        </p>
+                        <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
+                            <p class="text-sm text-green-800 mb-2">
+                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el tutor enlazado en el aula de Moodle. Te orienta con preguntas y pistas, pero no te entrega el código completo.
+                            </p>
+                            <p class="text-sm text-green-800">
+                                <span class="font-bold">📝 Declaración:</span> al entregar, indica si usaste el tutor de IA y para qué (por ejemplo: «le pedí una pista para la condición del ciclo»).
+                            </p>
+                        </div>
+                    </div>
                     <!-- [FIN CONTENIDO — ACTIVIDADES] -->
 
                 </div>
@@ -699,6 +802,30 @@
             }
         ];
 
+        // Retroalimentación por pregunta: [si acierta, si falla]
+        const quizFeedback = [
+            [
+                        "Correcto: i vale 1, 2 y 3 mientras i <= 3; con i = 4 la condición es falsa y el ciclo termina.",
+                        "Revisa el valor inicial (i = 1) y la condición (i <= 3): se imprimen solo los valores que la cumplen. Error frecuente: empezar en 0 o incluir un valor de más."
+            ],
+            [
+                        "Correcto: el acumulador suma 1 + 2 + 3 + 4 = 10.",
+                        "Haz la prueba de escritorio con suma: 0 → 1 → 3 → 6 → 10. El acumulador suma cada valor de i, no cuenta las vueltas (eso sería un contador)."
+            ],
+            [
+                        "Correcto: se suman 5 + 3 + 2 = 10; el -1 es la señal de parada y no se acumula.",
+                        "El valor centinela detiene el ciclo y no forma parte de los datos: suma solo 5, 3 y 2. Si obtuviste 9, sumaste el -1."
+            ],
+            [
+                        "Correcto: i toma 2, 5 y 8; el siguiente sería 11, que supera el límite de 10.",
+                        "Avanza de 3 en 3 desde 2: 2, 5, 8. El 11 ya pasa el límite, así que no se imprime. Recuerda que el paso indica cuánto aumenta i en cada vuelta."
+            ],
+            [
+                        "Correcto: el bucle externo da 2 vueltas y en cada una el interno da 3; 2 × 3 = 6 líneas.",
+                        "El bucle interno se ejecuta completo en cada vuelta del externo: 3 líneas para i = 1 y 3 líneas para i = 2. Multiplica, no sumes."
+            ]
+];
+
         // Renderizado del quiz — NO MODIFICAR
         const quizContainer = document.getElementById('quiz-container');
         quizData.forEach((item, index) => {
@@ -775,6 +902,27 @@
         // Agrega aquí el código JavaScript de los elementos interactivos
         // de la sección de Contenido y Actividades.
         // Ejemplos: calculadoras, simuladores, drag & drop, etc.
+
+        // Retroalimentación por pregunta al finalizar la evaluación
+        document.getElementById('submit-quiz-btn').addEventListener('click', () => {
+            quizData.forEach((item, index) => {
+                const opciones = document.querySelectorAll(`.quiz-option[data-question="${index}"]`);
+                const elegida = document.querySelector(`.quiz-option.selected[data-question="${index}"]`);
+                opciones.forEach(o => o.classList.remove('fb-correcta', 'fb-incorrecta'));
+                const bloque = opciones[0].closest('.mb-6');
+                let caja = bloque.querySelector('.fb-explicacion');
+                if (!caja) { caja = document.createElement('div'); caja.setAttribute('role', 'status'); bloque.appendChild(caja); }
+                if (!elegida) {
+                    caja.className = 'fb-explicacion mal';
+                    caja.textContent = 'Sin responder. ' + quizFeedback[index][1];
+                    return;
+                }
+                const acierto = parseInt(elegida.dataset.option) === item.correct;
+                elegida.classList.add(acierto ? 'fb-correcta' : 'fb-incorrecta');
+                caja.className = 'fb-explicacion ' + (acierto ? 'ok' : 'mal');
+                caja.textContent = (acierto ? '✔ ' : '✘ ') + quizFeedback[index][acierto ? 0 : 1];
+            });
+        });
     </script>
 
     <!-- Plugin de accesibilidad — NO MODIFICAR NI MOVER -->
