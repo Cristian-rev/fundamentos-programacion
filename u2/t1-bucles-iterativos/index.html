@@ -184,6 +184,8 @@
         .fb-explicacion { margin-top: .6rem; padding: .6rem .8rem; border-radius: .4rem; font-size: .92rem; }
         .fb-explicacion.ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
         .fb-explicacion.mal { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+        .py-tutor { margin-top:.6rem; padding:.5rem .75rem; background:#eff6ff; border:1px solid #bfdbfe; border-radius:.4rem; font-size:.9rem; }
+        .py-tutor a { color:#1d4ed8; font-weight:700; text-decoration:underline; }
     </style>
 </head>
 <body class="bg-slate-50">
@@ -372,6 +374,7 @@ for i in range(1, 11):    # i toma los valores 1, 2, ..., 10
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> escribe en tu cuaderno cuántas líneas se mostrarán y cuál será la última. Luego compruébalo.</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=%23%20Tabla%20de%20multiplicar%20del%205%0Afor%20i%20in%20range%281%2C%2011%29%3A%20%20%20%20%23%20i%20toma%20los%20valores%201%2C%202%2C%20...%2C%2010%0A%20%20%20%20print%28%225%20x%22%2C%20i%2C%20%22%3D%22%2C%205%20%2A%20i%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota"><strong>Ojo con el límite:</strong> en PSeInt, <em>Hasta 10</em> incluye el 10; en Python, <code>range(1, 11)</code> se detiene <em>antes</em> del 11. El paso va como tercer valor: <em>Con Paso 2</em> equivale a <code>range(1, 11, 2)</code>. En Python, la sangría (los cuatro espacios) marca qué instrucciones se repiten; no existe <em>FinPara</em>.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -420,6 +423,7 @@ while i &lt;= 5:
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿qué valor tendrá <code>i</code> cuando el ciclo termine? ¿Qué pasaría si borras la línea <code>i = i + 1</code>?</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=i%20%3D%201%0Awhile%20i%20%3C%3D%205%3A%0A%20%20%20%20print%28%22N%C3%BAmero%3A%22%2C%20i%29%0A%20%20%20%20i%20%3D%20i%20%2B%201&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">La asignación <code>i &lt;- 1</code> de PSeInt se escribe <code>i = 1</code> en Python. Si el valor de la condición nunca cambia, el ciclo no termina: es el <strong>bucle infinito</strong>, el error más común con <code>while</code>.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -473,6 +477,7 @@ print("Número válido ingresado:", numero)</code></pre>
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> si el usuario escribe -3, luego 0 y luego 7, ¿cuántas veces se pide el número? En Python Tutor ya están cargadas esas tres entradas.</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=while%20True%3A%0A%20%20%20%20numero%20%3D%20int%28input%28%22Ingrese%20un%20n%C3%BAmero%20mayor%20que%20cero%3A%20%22%29%29%0A%20%20%20%20if%20numero%20%3E%200%3A%20%20%20%20%20%20%20%20%23%20equivale%20a%20%22Hasta%20Que%20n%C3%BAmero%20%3E%200%22%0A%20%20%20%20%20%20%20%20break%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20sale%20del%20ciclo%0Aprint%28%22N%C3%BAmero%20v%C3%A1lido%20ingresado%3A%22%2C%20numero%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%22-3%22%2C%20%220%22%2C%20%227%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota"><em>Hasta Que</em> repite mientras la condición sea <strong>falsa</strong>; <em>Mientras Que</em> repite mientras sea <strong>verdadera</strong>. Por eso, al traducir, la condición del <code>if ... break</code> es la condición de salida.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -573,7 +578,7 @@ print("Número válido ingresado:", numero)</code></pre>
                         </p>
                         <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
                             <p class="text-sm text-green-800 mb-2">
-                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el <a class="underline font-bold text-green-700" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">tutor socrático en Gemini</a>. Ábrelo con tu cuenta institucional, pulsa «Añadir habilidad» y luego, en un chat nuevo, escribe <strong>/</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas y pistas, pero no te entrega el código completo. No escribas datos personales.
+                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el <a class="underline font-bold text-green-700" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">tutor socrático en Gemini</a>. Ábrelo con tu cuenta institucional, pulsa «Añadir habilidad» y luego, en un chat nuevo, escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas y pistas, pero no te entrega el código completo. No escribas datos personales.
                             </p>
                             <p class="text-sm text-green-800">
                                 <span class="font-bold">📝 Declaración:</span> al entregar, indica si usaste el tutor de IA y para qué (por ejemplo: «le pedí una pista para la condición del ciclo»).
@@ -595,6 +600,9 @@ print("Número válido ingresado:", numero)</code></pre>
                     <div id="quiz-container"></div>
                     <button id="submit-quiz-btn" class="mt-6 bg-green-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-700 transition-colors">Finalizar evaluación</button>
                     <div id="quiz-result" class="mt-4 text-lg font-bold"></div>
+                    <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200 text-sm text-green-800">
+                        <span class="font-bold">🤖 ¿No entiendes por qué fallaste una pregunta?</span> Lee la explicación y, si sigues con dudas, <a class="underline font-bold" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">pregúntale al tutor socrático</a> (en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>). Cuéntale qué respondiste y por qué.
+                    </div>
                 </div>
             </div>
 

@@ -184,6 +184,8 @@
         .fb-explicacion { margin-top: .6rem; padding: .6rem .8rem; border-radius: .4rem; font-size: .92rem; }
         .fb-explicacion.ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
         .fb-explicacion.mal { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+        .py-tutor { margin-top:.6rem; padding:.5rem .75rem; background:#eff6ff; border:1px solid #bfdbfe; border-radius:.4rem; font-size:.9rem; }
+        .py-tutor a { color:#1d4ed8; font-weight:700; text-decoration:underline; }
     </style>
 </head>
 <body class="bg-slate-50">
@@ -328,6 +330,7 @@ print("Promedio por venta:", promedio)</code></pre>
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> calcula a mano el total y el promedio. ¿Qué pasaría con el promedio si la lista estuviera vacía?</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=ventas%20%3D%20%5B85000%2C%20120000%2C%2045000%2C%20210000%2C%2060000%5D%0Atotal%20%3D%200%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20acumulador%3A%20inicia%20en%20el%20neutro%20de%20la%20suma%0Afor%20venta%20in%20ventas%3A%20%20%20%20%20%20%20%20%20%20%20%20%23%20recorre%20la%20lista%2C%20un%20valor%20por%20vuelta%0A%20%20%20%20total%20%3D%20total%20%2B%20venta%0Apromedio%20%3D%20total%20%2F%20len%28ventas%29%20%20%23%20len%28%29%20cuenta%20los%20elementos%0Aprint%28%22Total%20vendido%3A%22%2C%20total%29%0Aprint%28%22Promedio%20por%20venta%3A%22%2C%20promedio%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">En PSeInt recorrerías un arreglo con <em>Para i = 1 Hasta n</em>; en Python, <code>for venta in ventas</code> entrega cada valor sin manejar el índice. Antes de dividir, verifica que haya al menos un dato: dividir entre cero detiene el programa.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -371,6 +374,7 @@ print("Ventas mayores a $100.000:", mayores)</code></pre>
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿cuántas vueltas da el ciclo y cuántas veces se incrementa <code>mayores</code>? No es lo mismo.</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=ventas%20%3D%20%5B85000%2C%20120000%2C%2045000%2C%20210000%2C%2060000%5D%0Amayores%20%3D%200%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20contador%20condicional%0Afor%20venta%20in%20ventas%3A%0A%20%20%20%20if%20venta%20%3E%20100000%3A%0A%20%20%20%20%20%20%20%20mayores%20%3D%20mayores%20%2B%201%20%20%20%23%20solo%20suma%201%20si%20se%20cumple%20la%20condici%C3%B3n%0Aprint%28%22Ventas%20mayores%20a%20%24100.000%3A%22%2C%20mayores%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">La diferencia con el acumulador está en dos detalles: el incremento va <em>dentro</em> del <code>if</code> y siempre suma 1, no el valor procesado. Si sacas la línea del <code>if</code>, obtendrías un contador simple de vueltas.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -421,6 +425,7 @@ else:
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿cuántas comparaciones hace el programa? ¿Y si buscas 9999, que no está?</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=codigos%20%3D%20%5B1024%2C%203381%2C%204507%2C%202290%5D%0Abuscado%20%3D%204507%0Ai%20%3D%200%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20%C3%ADndice%0Aencontrado%20%3D%20False%20%20%20%20%20%20%20%20%23%20indicador%20%28booleano%29%0Awhile%20i%20%3C%20len%28codigos%29%20and%20not%20encontrado%3A%0A%20%20%20%20if%20codigos%5Bi%5D%20%3D%3D%20buscado%3A%0A%20%20%20%20%20%20%20%20encontrado%20%3D%20True%0A%20%20%20%20else%3A%0A%20%20%20%20%20%20%20%20i%20%3D%20i%20%2B%201%0Aif%20encontrado%3A%0A%20%20%20%20print%28%22C%C3%B3digo%20encontrado%20en%20la%20posici%C3%B3n%22%2C%20i%29%0Aelse%3A%0A%20%20%20%20print%28%22El%20c%C3%B3digo%20no%20est%C3%A1%20en%20la%20lista%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">En Python las posiciones empiezan en 0: <code>codigos[0]</code> es el primer elemento. En PSeInt, según el perfil configurado, los arreglos suelen empezar en 1; tenlo presente al traducir la traza.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -465,6 +470,7 @@ print("Promedio:", suma / 3)</code></pre>
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> con las entradas 4.5, 7, 3.0 y 2.5 (ya cargadas en Python Tutor), ¿cuántas veces se pide un dato y cuál es el promedio?</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=suma%20%3D%200%0Afor%20k%20in%20range%281%2C%204%29%3A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%23%20se%20sabe%20cu%C3%A1ntas%3A%203%20notas%0A%20%20%20%20nota%20%3D%20float%28input%28%22Ingrese%20una%20nota%20%280%20a%205%29%3A%20%22%29%29%0A%20%20%20%20while%20nota%20%3C%200%20or%20nota%20%3E%205%3A%20%20%20%20%20%20%20%20%20%20%23%20no%20se%20sabe%20cu%C3%A1ntos%20intentos%0A%20%20%20%20%20%20%20%20nota%20%3D%20float%28input%28%22Nota%20inv%C3%A1lida.%20Ingrese%20un%20valor%20de%200%20a%205%3A%20%22%29%29%0A%20%20%20%20suma%20%3D%20suma%20%2B%20nota%0Aprint%28%22Promedio%3A%22%2C%20suma%20%2F%203%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%224.5%22%2C%20%227%22%2C%20%223.0%22%2C%20%222.5%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota"><code>float()</code> convierte el texto en número con decimales, necesario para notas como 4.5. El <code>while</code> interno cumple el papel del <em>Repetir</em>: aquí se resolvió leyendo antes del ciclo, otra forma válida de garantizar al menos una lectura.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -514,6 +520,7 @@ print("El bucle interno se ejecutó", veces, "veces")</code></pre>
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> escribe tu respuesta antes de ejecutar y compárala con la pregunta 5 de la evaluación.</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=veces%20%3D%200%0Afor%20fila%20in%20range%281%2C%205%29%3A%20%20%20%20%20%20%20%20%20%20%20%20%23%20bucle%20externo%3A%204%20filas%0A%20%20%20%20for%20columna%20in%20range%281%2C%206%29%3A%20%20%20%20%20%23%20bucle%20interno%3A%205%20columnas%0A%20%20%20%20%20%20%20%20veces%20%3D%20veces%20%2B%201%0Aprint%28%22El%20bucle%20interno%20se%20ejecut%C3%B3%22%2C%20veces%2C%20%22veces%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">Usa variables de control distintas en cada bucle (<code>fila</code> y <code>columna</code>). Si ambos usaran la misma variable, el bucle interno alteraría la cuenta del externo.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -570,7 +577,7 @@ print("El bucle interno se ejecutó", veces, "veces")</code></pre>
                         </p>
                         <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
                             <p class="text-sm text-green-800 mb-2">
-                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el <a class="underline font-bold text-green-700" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">tutor socrático en Gemini</a>. Ábrelo con tu cuenta institucional, pulsa «Añadir habilidad» y luego, en un chat nuevo, escribe <strong>/</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas y pistas, pero no te entrega el código completo. No escribas datos personales.
+                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el <a class="underline font-bold text-green-700" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">tutor socrático en Gemini</a>. Ábrelo con tu cuenta institucional, pulsa «Añadir habilidad» y luego, en un chat nuevo, escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas y pistas, pero no te entrega el código completo. No escribas datos personales.
                             </p>
                             <p class="text-sm text-green-800">
                                 <span class="font-bold">📝 Declaración:</span> al entregar, indica si usaste el tutor de IA y para qué (por ejemplo: «le pedí una pista para la condición del ciclo»).
@@ -592,6 +599,9 @@ print("El bucle interno se ejecutó", veces, "veces")</code></pre>
                     <div id="quiz-container"></div>
                     <button id="submit-quiz-btn" class="mt-6 bg-green-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-700 transition-colors">Finalizar evaluación</button>
                     <div id="quiz-result" class="mt-4 text-lg font-bold"></div>
+                    <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200 text-sm text-green-800">
+                        <span class="font-bold">🤖 ¿No entiendes por qué fallaste una pregunta?</span> Lee la explicación y, si sigues con dudas, <a class="underline font-bold" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">pregúntale al tutor socrático</a> (en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>). Cuéntale qué respondiste y por qué.
+                    </div>
                 </div>
             </div>
 

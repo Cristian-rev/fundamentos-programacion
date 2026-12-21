@@ -184,6 +184,8 @@
         .fb-explicacion { margin-top: .6rem; padding: .6rem .8rem; border-radius: .4rem; font-size: .92rem; }
         .fb-explicacion.ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
         .fb-explicacion.mal { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+        .py-tutor { margin-top:.6rem; padding:.5rem .75rem; background:#eff6ff; border:1px solid #bfdbfe; border-radius:.4rem; font-size:.9rem; }
+        .py-tutor a { color:#1d4ed8; font-weight:700; text-decoration:underline; }
     </style>
 </head>
 <body class="bg-slate-50">
@@ -340,6 +342,7 @@ while contador &lt; 5:
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿cuántas líneas se mostrarán y cuál será el último número? ¿Qué valor tendrá <code>contador</code> al salir del ciclo?</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=contador%20%3D%200%0Awhile%20contador%20%3C%205%3A%0A%20%20%20%20print%28%22Iteraci%C3%B3n%20n%C3%BAmero%3A%22%2C%20contador%29%0A%20%20%20%20contador%20%3D%20contador%20%2B%201%20%20%20%20%23%20tambi%C3%A9n%20se%20escribe%20contador%20%2B%3D%201&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">En Python no se declara el tipo: <em>Definir contador Como Entero</em> desaparece y basta con <code>contador = 0</code>. El patrón es el mismo: inicializar antes del ciclo, verificar en la condición y actualizar dentro del bloque.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -393,6 +396,7 @@ print("La suma total es:", suma)</code></pre>
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> con las entradas 4, 7 y 9 (ya cargadas en Python Tutor), anota el valor de <code>suma</code> después de cada vuelta.</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=suma%20%3D%200%0Afor%20i%20in%20range%281%2C%204%29%3A%0A%20%20%20%20numero%20%3D%20int%28input%28%22Ingrese%20un%20n%C3%BAmero%3A%20%22%29%29%0A%20%20%20%20suma%20%3D%20suma%20%2B%20numero%20%20%20%20%23%20tambi%C3%A9n%3A%20suma%20%2B%3D%20numero%0Aprint%28%22La%20suma%20total%20es%3A%22%2C%20suma%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%224%22%2C%20%227%22%2C%20%229%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota"><code>input()</code> devuelve texto; <code>int()</code> lo convierte en número. Sin esa conversión, Python uniría los textos («4» + «7» = «47») en lugar de sumarlos.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -443,6 +447,7 @@ print("La suma total es:", suma)</code></pre>
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> si el usuario escribe 5, 3, 2 y -1 (ya cargados en Python Tutor), ¿cuál es la suma final? ¿Se suma el -1?</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=suma%20%3D%200%0Anumero%20%3D%20int%28input%28%22Ingrese%20un%20n%C3%BAmero%20%28-1%20para%20terminar%29%3A%20%22%29%29%0Awhile%20numero%20%21%3D%20-1%3A%0A%20%20%20%20suma%20%3D%20suma%20%2B%20numero%0A%20%20%20%20numero%20%3D%20int%28input%28%22Ingrese%20otro%20n%C3%BAmero%20%28-1%20para%20terminar%29%3A%20%22%29%29%0Aprint%28%22La%20suma%20total%20es%3A%22%2C%20suma%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%225%22%2C%20%223%22%2C%20%222%22%2C%20%22-1%22%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">El operador <em>&lt;&gt;</em> de PSeInt se escribe <code>!=</code> en Python. Observa la <strong>lectura antes del ciclo</strong>: si se omite, la condición no tiene un valor que evaluar en la primera vuelta.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -490,6 +495,7 @@ for i in range(8, 0, -2):
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿qué imprimiría <code>range(1, 8, 2)</code>? ¿Y <code>range(8, 1, -2)</code>? Compruébalo cambiando el código en Python Tutor.</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=%23%20Ascendente%3A%201%2C%203%2C%205%2C%207%0Afor%20i%20in%20range%281%2C%209%2C%202%29%3A%0A%20%20%20%20print%28%22Valor%20de%20i%3A%22%2C%20i%29%0A%0A%23%20Descendente%3A%208%2C%206%2C%204%2C%202%0Afor%20i%20in%20range%288%2C%200%2C%20-2%29%3A%0A%20%20%20%20print%28%22Valor%20de%20i%3A%22%2C%20i%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota"><code>range(inicio, fin, paso)</code> se detiene <em>antes</em> de <code>fin</code>. Por eso <em>Hasta 8</em> se traduce con fin 9 y, en el descendente, <em>Hasta 1</em> se traduce con fin 0.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -538,6 +544,7 @@ for i in range(8, 0, -2):
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿cuántas líneas se imprimirán en total? Escribe la primera y la última antes de ejecutar.</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=for%20i%20in%20range%281%2C%203%29%3A%20%20%20%20%20%20%20%20%20%20%23%20bucle%20externo%3A%20i%20%3D%201%2C%202%0A%20%20%20%20for%20j%20in%20range%281%2C%204%29%3A%20%20%20%20%20%20%23%20bucle%20interno%3A%20j%20%3D%201%2C%202%2C%203%0A%20%20%20%20%20%20%20%20resultado%20%3D%20i%20%2A%20j%0A%20%20%20%20%20%20%20%20print%28i%2C%20%22x%22%2C%20j%2C%20%22%3D%22%2C%20resultado%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">En Python, el anidamiento se ve en la sangría: el bucle interno va cuatro espacios más adentro que el externo. Total de vueltas del interno = vueltas del externo × vueltas del interno (2 × 3 = 6).</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -594,7 +601,7 @@ for i in range(8, 0, -2):
                         </p>
                         <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
                             <p class="text-sm text-green-800 mb-2">
-                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el <a class="underline font-bold text-green-700" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">tutor socrático en Gemini</a>. Ábrelo con tu cuenta institucional, pulsa «Añadir habilidad» y luego, en un chat nuevo, escribe <strong>/</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas y pistas, pero no te entrega el código completo. No escribas datos personales.
+                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el <a class="underline font-bold text-green-700" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">tutor socrático en Gemini</a>. Ábrelo con tu cuenta institucional, pulsa «Añadir habilidad» y luego, en un chat nuevo, escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas y pistas, pero no te entrega el código completo. No escribas datos personales.
                             </p>
                             <p class="text-sm text-green-800">
                                 <span class="font-bold">📝 Declaración:</span> al entregar, indica si usaste el tutor de IA y para qué (por ejemplo: «le pedí una pista para la condición del ciclo»).
@@ -616,6 +623,9 @@ for i in range(8, 0, -2):
                     <div id="quiz-container"></div>
                     <button id="submit-quiz-btn" class="mt-6 bg-green-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-700 transition-colors">Finalizar evaluación</button>
                     <div id="quiz-result" class="mt-4 text-lg font-bold"></div>
+                    <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200 text-sm text-green-800">
+                        <span class="font-bold">🤖 ¿No entiendes por qué fallaste una pregunta?</span> Lee la explicación y, si sigues con dudas, <a class="underline font-bold" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">pregúntale al tutor socrático</a> (en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>). Cuéntale qué respondiste y por qué.
+                    </div>
                 </div>
             </div>
 

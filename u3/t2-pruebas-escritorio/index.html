@@ -184,6 +184,8 @@
         .fb-explicacion { margin-top: .6rem; padding: .6rem .8rem; border-radius: .4rem; font-size: .92rem; }
         .fb-explicacion.ok { background: #f0fdf4; border: 1px solid #bbf7d0; color: #14532d; }
         .fb-explicacion.mal { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+        .py-tutor { margin-top:.6rem; padding:.5rem .75rem; background:#eff6ff; border:1px solid #bfdbfe; border-radius:.4rem; font-size:.9rem; }
+        .py-tutor a { color:#1d4ed8; font-weight:700; text-decoration:underline; }
     </style>
 </head>
 <body class="bg-slate-50">
@@ -334,6 +336,7 @@ print("Resultado:", suma)</code></pre>
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> completa a mano la tabla de traza (columnas i y suma) y luego compárala con la salida del programa.</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=suma%20%3D%200%0Aprint%28%22i%22%2C%20%22suma%22%29%20%20%20%20%20%20%20%20%20%20%23%20encabezado%20de%20la%20tabla%0Afor%20i%20in%20range%281%2C%205%29%3A%0A%20%20%20%20suma%20%3D%20suma%20%2B%20i%0A%20%20%20%20print%28i%2C%20suma%29%20%20%20%20%20%20%20%20%20%20%23%20una%20fila%20por%20iteraci%C3%B3n%0Aprint%28%22Resultado%3A%22%2C%20suma%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">Imprimir las variables en cada vuelta es la versión en código de la prueba de escritorio. Python Tutor va más lejos: muestra el valor de cada variable en cada paso, como una tabla de traza automática.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -428,6 +431,7 @@ for edad in casos:
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> según el enunciado (edad válida de 18 a 120), ¿qué resultado <em>esperas</em> para cada caso? ¿En cuáles difiere lo que imprime el programa?</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=casos%20%3D%20%5B17%2C%2018%2C%2065%2C%20120%2C%20121%5D%0Afor%20edad%20in%20casos%3A%0A%20%20%20%20if%20edad%20%3E%2018%20and%20edad%20%3C%20120%3A%20%20%20%20%20%23%20%C2%A1revisa%20estas%20comparaciones%21%0A%20%20%20%20%20%20%20%20print%28edad%2C%20%22V%C3%A1lida%22%29%0A%20%20%20%20else%3A%0A%20%20%20%20%20%20%20%20print%28edad%2C%20%22Inv%C3%A1lida%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">Con <code>&gt;</code> y <code>&lt;</code> se rechazan 18 y 120, que son bordes válidos. Solo los casos de borde revelan el error; un valor normal como 65 pasa en ambas versiones.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -472,6 +476,7 @@ for edad, esperado in casos:
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿cuántos casos marcarán ✓? Cambia <code>&gt;=</code> por <code>&gt;</code> y predice qué fila cambia.</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=casos%20%3D%20%5B%2817%2C%20%22Inv%C3%A1lida%22%29%2C%20%2818%2C%20%22V%C3%A1lida%22%29%2C%20%2865%2C%20%22V%C3%A1lida%22%29%2C%20%28120%2C%20%22V%C3%A1lida%22%29%2C%20%28121%2C%20%22Inv%C3%A1lida%22%29%5D%0Afor%20edad%2C%20esperado%20in%20casos%3A%0A%20%20%20%20if%20edad%20%3E%3D%2018%20and%20edad%20%3C%3D%20120%3A%0A%20%20%20%20%20%20%20%20obtenido%20%3D%20%22V%C3%A1lida%22%0A%20%20%20%20else%3A%0A%20%20%20%20%20%20%20%20obtenido%20%3D%20%22Inv%C3%A1lida%22%0A%20%20%20%20print%28edad%2C%20esperado%2C%20obtenido%2C%20%22%E2%9C%93%22%20if%20obtenido%20%3D%3D%20esperado%20else%20%22%E2%9C%97%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">Este programa hace lo mismo que la tabla completa de casos de prueba de la figura: compara lo obtenido con lo esperado. Es el principio de las pruebas automatizadas que usarás en cursos posteriores.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -518,6 +523,7 @@ for clase, edad in representantes.items():
                                     <p class="py-predice"><strong>✋ Antes de ejecutar:</strong> ¿qué resultado esperas para cada clase? ¿Por qué basta un valor por clase?</p>
                                     <p><a class="py-boton" href="https://pythontutor.com/visualize.html#code=representantes%20%3D%20%7B%22menor%20que%2018%22%3A%205%2C%20%22entre%2018%20y%20120%22%3A%2065%2C%20%22mayor%20que%20120%22%3A%20150%7D%0Afor%20clase%2C%20edad%20in%20representantes.items%28%29%3A%0A%20%20%20%20if%20edad%20%3E%3D%2018%20and%20edad%20%3C%3D%20120%3A%0A%20%20%20%20%20%20%20%20print%28clase%2C%20%22-%3E%22%2C%20edad%2C%20%22V%C3%A1lida%22%29%0A%20%20%20%20else%3A%0A%20%20%20%20%20%20%20%20print%28clase%2C%20%22-%3E%22%2C%20edad%2C%20%22Inv%C3%A1lida%22%29&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false" target="_blank" rel="noopener">▶ Ver paso a paso en Python Tutor</a></p>
                                     <p class="py-nota">La partición reduce el número de pruebas: si 65 funciona, se asume que cualquier valor de esa clase también. Combinada con los valores límite (17, 18, 120, 121), la cobertura es mucho más completa.</p>
+                                    <p class="py-tutor">🤖 ¿Te atascaste? <a href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Pregúntale al tutor socrático</a>: en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas, sin darte la solución.</p>
                                 </section>
                             </div>
                         </div>
@@ -575,7 +581,7 @@ for clase, edad in representantes.items():
                         </p>
                         <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200">
                             <p class="text-sm text-green-800 mb-2">
-                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el <a class="underline font-bold text-green-700" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">tutor socrático en Gemini</a>. Ábrelo con tu cuenta institucional, pulsa «Añadir habilidad» y luego, en un chat nuevo, escribe <strong>/</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas y pistas, pero no te entrega el código completo. No escribas datos personales.
+                                <span class="font-bold">🤖 Tutor de IA del curso:</span> si te atascas, usa el <a class="underline font-bold text-green-700" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">tutor socrático en Gemini</a>. Ábrelo con tu cuenta institucional, pulsa «Añadir habilidad» y luego, en un chat nuevo, escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>. Te orienta con preguntas y pistas, pero no te entrega el código completo. No escribas datos personales.
                             </p>
                             <p class="text-sm text-green-800">
                                 <span class="font-bold">📝 Declaración:</span> al entregar, indica si usaste el tutor de IA y para qué (por ejemplo: «le pedí una pista para la condición del ciclo»).
@@ -597,6 +603,9 @@ for clase, edad in representantes.items():
                     <div id="quiz-container"></div>
                     <button id="submit-quiz-btn" class="mt-6 bg-green-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-700 transition-colors">Finalizar evaluación</button>
                     <div id="quiz-result" class="mt-4 text-lg font-bold"></div>
+                    <div class="mt-4 p-4 bg-green-50 rounded-lg border border-green-200 text-sm text-green-800">
+                        <span class="font-bold">🤖 ¿No entiendes por qué fallaste una pregunta?</span> Lee la explicación y, si sigues con dudas, <a class="underline font-bold" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">pregúntale al tutor socrático</a> (en Gemini escribe <strong>@</strong> y elige <em>tutor-fundamentos-programacion</em>). Cuéntale qué respondiste y por qué.
+                    </div>
                 </div>
             </div>
 
