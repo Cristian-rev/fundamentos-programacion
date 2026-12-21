@@ -26,6 +26,11 @@
   .boton.secundario { background: var(--verde-claro); color: var(--verde); border: 1px solid var(--borde); }
   .boton:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
   .pendiente { background: var(--verde-claro); border: 1px dashed var(--borde); border-radius: 12px; padding: 1rem 1.2rem; font-size: .9rem; color: var(--suave); }
+  .tutor { display:flex; gap:1rem; align-items:flex-start; background:#eff6ff; border:1px solid #bfdbfe; border-radius:12px; padding:1rem 1.2rem; margin-top:1.5rem; }
+  .tutor h2 { margin:0 0 .3rem; color:#1e3a8a; font-size:1.05rem; }
+  .tutor p { margin:.2rem 0; font-size:.9rem; color:var(--texto); }
+  .tutor ol { margin:.4rem 0 .2rem 1.1rem; padding:0; font-size:.9rem; }
+  .boton.tutor-btn { background:#1d4ed8; color:#fff; margin-top:.5rem; }
   footer { margin-top: 2.5rem; border-top: 1px solid #e2e8f0; font-size: .82rem; color: var(--suave); }
   footer a { color: var(--verde); }
 </style>
@@ -42,6 +47,20 @@
 </header>
 
 <main class="envoltura">
+  <section class="tutor" aria-label="Tutor de IA del curso">
+    <div style="font-size:2rem" aria-hidden="true">🤖</div>
+    <div>
+      <h2>Tutor socrático de IA del curso</h2>
+      <p>Te ayuda a razonar con preguntas y pistas sobre algoritmos, PSeInt y Python. No entrega el código de las tareas.</p>
+      <ol>
+        <li>Abre el tutor con tu cuenta de correo institucional y pulsa «Añadir habilidad».</li>
+        <li>En Gemini, abre un chat nuevo, escribe <strong>/</strong> y elige <em>tutor-fundamentos-programacion</em>.</li>
+        <li>No escribas datos personales y declara en tus entregas si lo usaste y para qué.</li>
+      </ol>
+      <a class="boton tutor-btn" href="https://gemini.google.com/customize/skills/d/1QFtcvg78m6SwYcrr6QtpA6j70KIOwilH?usp=sharing" target="_blank" rel="noopener">Abrir el tutor en Gemini</a>
+    </div>
+  </section>
+
   <h2>Unidad 1. Fundamentos de la lógica de programación</h2>
   <p class="ra">RA1. Desarrollar algoritmos que resuelven problemas sencillos empleando estructuras secuenciales y condicionales.</p>
   <div class="temas">
